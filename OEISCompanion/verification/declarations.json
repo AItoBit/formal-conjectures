@@ -1,0 +1,146 @@
+{
+  "modules": [
+    {
+      "file": "2.lean",
+      "original_sha256": "d37fd2f16d59539e88f76a3c0693a31a093105547bb8c1168ad916686df8150d",
+      "edited_sha256": "48288dcce2a7f2d9c679669b0bc260c7d440f6d7c9b0d06550c04d66406ce854",
+      "targets": [
+        "OeisA2.density_one"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "40.lean",
+      "original_sha256": "ced5978e0d3af53abee25acce660e2b4a5c109f598328b3bad4b77b9fcab5bf7",
+      "edited_sha256": "6b10a0b80f4f5348e32bdd76d01dad2ecb2f2cc9c7157ea5da7890933374a7e7",
+      "targets": [
+        "OeisA40.conjecture"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "41.lean",
+      "original_sha256": "d6994720e16e9f267fb89e7674e7a2bc660ca7f5aa0c57e48c554feb58c6822e",
+      "edited_sha256": "e328a527949420d96507fb5fbc9e0ada0d5bbf01db60ae7e17eaaac9a56414ab",
+      "targets": [
+        "OeisA41.noPowerPartitionNumber"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "224.lean",
+      "original_sha256": "bd6cf324b2b352f1344b5b39922adc6f4029bb5ec2c7bf6c5c3cc80c6c5b2665",
+      "edited_sha256": "c1344b653f8307f2aecfc0c0fdbe2a465ed9b780116eac6cc20182a77ba87dc9",
+      "targets": [
+        "OeisA224.conjecture"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "945.lean",
+      "original_sha256": "9656e23d7061c5ba00f6f87dec4342a941b3cce98e532e3be5ca93e0588ae6dd",
+      "edited_sha256": "7df7d8dbb1ce1e2f8a11534b299ae6afc5aaa4c5409f4876528c55e97be80f2b",
+      "targets": [
+        "OeisA945.every_prime_occurs"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "1146.lean",
+      "original_sha256": "5b42e2223c47e9e14e0f32eed093cb3d8d32c0aeb6e9117640287d3f60d78d8c",
+      "edited_sha256": "cd79071de4dd5325ed79c2a1215c3a116949fac4fff64ddce877bacada3cad27",
+      "targets": [
+        "OeisA1146.conjecture"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "1157.lean",
+      "original_sha256": "66c4afb34b30ebdb881deae8d3a0965092027b682e413d322c50b7b2f3d58ef7",
+      "edited_sha256": "0e8a0c0b662d57f2214ed0d76c6b3779c6e770a53d7328c1dbf89532f88799a6",
+      "targets": [
+        "OeisA1157.conjecture"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "1599.lean",
+      "original_sha256": "f22a7042ff49b4d8cab324690f5421e21f69d42263b0e908047ffac40ef367c6",
+      "edited_sha256": "27a4c388fbc7fa03e9d515d949fe8eaf6c1b1738adbbf80912d8e7bc80e9db98",
+      "targets": [
+        "OeisA1599.eq_one_of_odd_of_a"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "2326.lean",
+      "original_sha256": "c15b7af40db61228f600a9ffbdabf3d1e751138b0b92b6f141e3cb6463eb5d4a",
+      "edited_sha256": "977fa9bf5adddd14766a35aebe615df5e6a8f48a3c06b89084ce2376bcfb97c7",
+      "targets": [
+        "OeisA2326.conjecture1",
+        "OeisA2326.conjecture2"
+      ],
+      "preserved": true
+    },
+    {
+      "file": "2407.lean",
+      "original_sha256": "1a75e0961ab26ae37bc2fb5c8c711bca31c13df4ff0937fa0540cc060e3afc3a",
+      "edited_sha256": "265517f6c8d7d6104ce81b34211c943943c3631414d28eaeefe8090924f3e667",
+      "targets": [
+        "OeisA2407.conjecture"
+      ],
+      "preserved": true
+    }
+  ],
+  "added": [
+    "OeisA2.cursor_eq_a",
+    "OeisA2.prefix_length_add_count",
+    "OeisA2.density_one_iff_prefix_growth",
+    "OeisA40.exists_gt_log_log_sub_lt",
+    "OeisA41.card_parts",
+    "OeisA41.no_power_iff_prime_exponents",
+    "OeisA41.no_power_of_le_five",
+    "OeisA224.a_eq_card_image",
+    "OeisA224.a_le_half_of_not_prime",
+    "OeisA224.exists_quotient_gt_four",
+    "OeisA945.prime_a_succ",
+    "OeisA945.prime_dvd_b_iff",
+    "OeisA945.injective_a_succ",
+    "OeisA1146.four_dvd_of_divisibility",
+    "OeisA1146.conjecture_of_isPrimePow",
+    "OeisA1157.sigma_div_pow_eq_sum",
+    "OeisA1157.floor_sigma_div_pow",
+    "OeisA1157.fract_sigma_div_pow_eq_iff",
+    "OeisA1157.fract_ne_of_coprime",
+    "OeisA1157.fract_ne_prime_pow",
+    "OeisA1157.fract_ne_of_coprime_indices",
+    "OeisA1157.fract_ne_of_squarefree",
+    "OeisA1599.not_coprime_sigma_one",
+    "OeisA1599.not_a_of_isPrimePow",
+    "OeisA2326.a_prime_pow",
+    "OeisA2326.a_prime_pow_succ_iff",
+    "OeisA2326.conjecture1_iff_forall",
+    "OeisA2326.a_prime_pow_succ_of_lt_10000",
+    "OeisA2407.a_iff_quadratic",
+    "OeisA2407.a_iff_square",
+    "OeisA2407.infinite_iff_quadratic"
+  ],
+  "changed_tests": [
+    "OeisA41.partitionNumber_3",
+    "OeisA41.partitionNumber_4",
+    "OeisA41.partitionNumber_5"
+  ],
+  "open": [
+    "OeisA2.density_one",
+    "OeisA40.conjecture",
+    "OeisA41.noPowerPartitionNumber",
+    "OeisA224.conjecture",
+    "OeisA945.every_prime_occurs",
+    "OeisA1146.conjecture",
+    "OeisA1157.conjecture",
+    "OeisA1599.eq_one_of_odd_of_a",
+    "OeisA2326.conjecture1",
+    "OeisA2326.conjecture2",
+    "OeisA2407.conjecture"
+  ]
+}
