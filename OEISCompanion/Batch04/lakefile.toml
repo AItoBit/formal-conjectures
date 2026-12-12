@@ -1,0 +1,22 @@
+name = "oeis_batch_four"
+version = "0.1.0"
+defaultTargets = ["Greathouse"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "OEIS"
+
+[[lean_lib]]
+name = "LongGapsBetweenPrimes"
+[lean_lib.leanOptions]
+autoImplicit = true
+
+[[lean_lib]]
+name = "Greathouse"
