@@ -1,0 +1,153 @@
+[
+  {
+    "oeis": "A011545",
+    "original": "OeisA11545.conjecture1",
+    "target": "OeisA11545.target1",
+    "status": "partial",
+    "sections": "PiDigits",
+    "notes": "Research/pi/notes.md",
+    "lemmas": [
+      "OeisA11545.zeros",
+      "OeisA11545.simultaneous"
+    ],
+    "result": "En cada paridad hay infinitos índices en los que el prefijo de π no es cuadrado y el intervalo de Galperin no contiene enteros. Si dos prefijos cuadrados están separados por dos cifras, las cifras añadidas son 00 para n ≥ 3.",
+    "gap": "Excluir también los cuadrados aislados. El cálculo independiente hasta n = 50.000 no controla la cola."
+  },
+  {
+    "oeis": "A011545",
+    "original": "OeisA11545.conjecture2",
+    "target": "OeisA11545.target2",
+    "status": "partial",
+    "sections": "PiDigits",
+    "notes": "Research/pi/notes.md",
+    "lemmas": [
+      "OeisA11545.error_bound",
+      "OeisA11545.nines",
+      "OeisA11545.simultaneous",
+      "OeisA11545.no_bad_of_separated"
+    ],
+    "result": "Un fallo para n ≥ 3 exige una aproximación a un entero por debajo y las dos cifras siguientes son 99. Se da un criterio suficiente de separación y se comprueban por cálculo los índices de 0 a 50.000.",
+    "gap": "Obtener una cota efectiva que enlace los casos finitos con la estimación asintótica de la literatura."
+  },
+  {
+    "oeis": "A017666",
+    "original": "OeisA17666.conjecture",
+    "target": "OeisA17666.target",
+    "status": "partial",
+    "sections": "Denominator",
+    "notes": "Research/practical/notes.md",
+    "lemmas": [
+      "OeisA17666.target_iff_no_odd_multiperfect",
+      "OeisA17666.of_squarefree_gcd",
+      "OeisA17666.of_small_odd_part"
+    ],
+    "result": "Se reproduce la equivalencia de LainsNL con la inexistencia de números multiperfectos impares mayores que uno. Se prueba la implicación cuando el mcd es libre de cuadrados y también bajo una cota cúbica para su parte impar.",
+    "gap": "Descartar los posibles factores multiperfectos impares que escapan a los criterios suficientes."
+  },
+  {
+    "oeis": "A024356",
+    "original": "OeisA24356.conjecture",
+    "target": "OeisA24356.target",
+    "status": "partial",
+    "sections": "Hankel",
+    "notes": "Research/hankel/notes.md",
+    "lemmas": [
+      "OeisA24356.a_4",
+      "OeisA24356.later_nonzero_mod",
+      "OeisA24356.infinitely_many_nonzero"
+    ],
+    "result": "El determinante vale cero en el orden 4. Para todo B hay un orden k > B cuyo determinante no es divisible por el primo de índice B. El cálculo modular hasta 100.000 solo detecta el cero de orden 4.",
+    "gap": "Descartar otros ceros aislados a partir del orden 100.001 y certificar en Lean la parte finita si se usa para cerrar la conjetura."
+  },
+  {
+    "oeis": "A034693",
+    "original": "OeisA34693.a_isBigO",
+    "target": "OeisA34693.target3",
+    "status": "partial",
+    "sections": "Asymptotic",
+    "notes": "Research/asymptotic/notes.md",
+    "lemmas": [
+      "OeisA34693.target3_iff_bounded",
+      "OeisA34693.target4_iff_not_target3"
+    ],
+    "result": "La cota asintótica equivale a que el conjunto de cocientes esté acotado superiormente, incluidas las excepciones iniciales.",
+    "gap": "Completar la verificación de la adaptación de la criba para negar la cota."
+  },
+  {
+    "oeis": "A034693",
+    "original": "OeisA34693.a_unbounded",
+    "target": "OeisA34693.target4",
+    "status": "partial",
+    "sections": "Asymptotic",
+    "notes": "Research/asymptotic/notes.md",
+    "lemmas": [
+      "OeisA34693.target4_iff_arbitrarily_large",
+      "OeisA34693.block_transfer",
+      "OeisA34693.frequent_log_lower"
+    ],
+    "result": "La contra-conjetura exige superar cualquier múltiplo de log n log log n en índices arbitrariamente grandes. Se transfieren huecos entre residuos invertibles a cotas para el multiplicador mínimo.",
+    "gap": "Conectar la cobertura parcial y las raíces simultáneas con la cota de crecimiento en Lean."
+  },
+  {
+    "oeis": "A034693",
+    "original": "OeisA34693.exists_k",
+    "target": "OeisA34693.target1",
+    "status": "partial",
+    "sections": "Least",
+    "notes": "Research/least/notes.md",
+    "lemmas": [
+      "OeisA34693.bound_iff",
+      "OeisA34693.prescribed_multiple",
+      "OeisA34693.simultaneous"
+    ],
+    "result": "Para cualesquiera m, q positivos hay infinitos múltiplos n de q con multiplicador mínimo igual a m. Se pueden cumplir simultáneamente las dos cotas para k y la cota para el primo.",
+    "gap": "Cubrir todos los módulos n > 1. La existencia de familias infinitas no implica uniformidad."
+  },
+  {
+    "oeis": "A034693",
+    "original": "OeisA34693.exists_k_stronger",
+    "target": "OeisA34693.target2",
+    "status": "partial",
+    "sections": "Least",
+    "notes": "Research/least/notes.md",
+    "lemmas": [
+      "OeisA34693.root_bound_iff",
+      "OeisA34693.stronger_iff",
+      "OeisA34693.stronger_implies",
+      "OeisA34693.simultaneous"
+    ],
+    "result": "La cota con raíz cuarta equivale exactamente a (a(n) − 1)⁴ < n³ para n positivo e implica la cota débil. Se verifica para familias infinitas y se comprueba por cálculo hasta dos millones.",
+    "gap": "Demostrar la desigualdad entera para todo n positivo o encontrar un contraejemplo."
+  },
+  {
+    "oeis": "A034694",
+    "original": "OeisA34694.conjecture",
+    "target": "OeisA34694.target",
+    "status": "partial",
+    "sections": "Least",
+    "notes": "Research/least/notes.md",
+    "lemmas": [
+      "OeisA34694.link",
+      "OeisA34694.bound_iff",
+      "OeisA34694.targets_iff"
+    ],
+    "result": "Para n positivo, A034694(n) = n·A034693(n) + 1. Si n > 1, la cota cuadrática equivale punto por punto a la existencia de k < n con nk + 1 primo. La PR #10270 aporta esta relación al repositorio.",
+    "gap": "Resolver el enunciado equivalente de A034693 para cada n > 1."
+  },
+  {
+    "oeis": "A037274",
+    "original": "OeisA37274.home_prime_conjecture",
+    "target": "OeisA37274.target",
+    "status": "partial",
+    "sections": "Home",
+    "notes": "Research/home/notes.md",
+    "lemmas": [
+      "OeisA37274.splice_gap",
+      "OeisA37274.gap_coefficient",
+      "OeisA37274.quadratic_growth",
+      "OeisA37274.reaches_iff_below_quadratic"
+    ],
+    "result": "Para un compuesto n, el incremento al concatenar los factores primos cumple (S(n) − n)² ≥ 12n. Si tras k pasos el valor sigue siendo compuesto, es al menos n + 2k(k + 2).",
+    "gap": "Probar que toda órbita con inicio n ≥ 2 desciende en algún paso por debajo de esa barrera, o construir una órbita que nunca lo haga."
+  }
+]

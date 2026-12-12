@@ -1,0 +1,4 @@
+71 declarations checked, no nonstandard axioms
+SHA-256 7b7efbd44533214de5d04a3719919e4b485955436e6648b46e96da7b11e517c4
+U2 diagnostic output SHA-256 92b6f94d12051469c0e4e74e06cde2d14d3ffe1dc33ee0a9c62adf8229f079fd
+OEIS.lean sections: [('Denominator.lean', 15), ('Hankel.lean', 10), ('Home.lean', 10), ('Least.lean', 14), ('PiDigits.lean', 11), ('Asymptotic.lean', 11)]

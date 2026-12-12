@@ -1,0 +1,193 @@
+{
+  "repository": "google-deepmind/formal-conjectures",
+  "date": "2026-12-12",
+  "scope": "Pull request search before submission. Matches are candidates for overlap, not proof endorsements.",
+  "queries": {
+    "A011545": [],
+    "A017666": [
+      {
+        "issue_number": 9403,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9403",
+        "state": "closed",
+        "title": "feat(OEIS/17666): add odd multiply-perfect equivalence variant linked to Palomar proof"
+      },
+      {
+        "issue_number": 5016,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/5016",
+        "state": "closed",
+        "title": "Add more conjectures from AutoOeis to formal-conjectures"
+      }
+    ],
+    "A024356": [
+      {
+        "issue_number": 5016,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/5016",
+        "state": "closed",
+        "title": "Add more conjectures from AutoOeis to formal-conjectures"
+      }
+    ],
+    "A034693": [
+      {
+        "issue_number": 4334,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/4334",
+        "state": "closed",
+        "title": "feat(OEIS/A034693): prove exists_k_best_possible"
+      },
+      {
+        "issue_number": 4328,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/4328",
+        "state": "closed",
+        "title": "feat: close research-solved sorries (Sierpinski 78557, Steiner S(5,6,12), Selfridge, OEIS A034693)"
+      }
+    ],
+    "A034694": [],
+    "A037274": [
+      {
+        "issue_number": 4794,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/4794",
+        "state": "closed",
+        "title": "feat(OEIS): add A037274 home-prime termination"
+      }
+    ],
+    "\"home primes\"": [],
+    "\"Hankel matrix\"": [
+      {
+        "issue_number": 5555,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/5555",
+        "state": "closed",
+        "title": "fix(OEIS/24356): the only-zero claim also requires a 4 = 0"
+      }
+    ],
+    "\"least prime\"": [
+      {
+        "issue_number": 8222,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8222",
+        "state": "open",
+        "title": "feat(ErdosProblems/985): add the √p - 2 bound for the least prime primitive root (McGown-Treviño-Trudgian)"
+      },
+      {
+        "issue_number": 10242,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/10242",
+        "state": "open",
+        "title": "feat(OEIS): prove prime divisor avoidance for A119563"
+      },
+      {
+        "issue_number": 9322,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9322",
+        "state": "open",
+        "title": "feat(ErdosProblems): formalise Erdős Problem 1181"
+      },
+      {
+        "issue_number": 9979,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9979",
+        "state": "open",
+        "title": "Add the Toda primes conjecture (arXiv 2511.19744)"
+      },
+      {
+        "issue_number": 8457,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8457",
+        "state": "open",
+        "title": "feat(ErdosProblems/462): deduce the prime-inclusive bound from Cramér’s theorem"
+      },
+      {
+        "issue_number": 8249,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8249",
+        "state": "open",
+        "title": "feat(Wikipedia/ProthPrime): prove proth_primality_criterion"
+      },
+      {
+        "issue_number": 8431,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8431",
+        "state": "open",
+        "title": "feat(Wikipedia/RowlandSequence): link a formal proof of Rowland's theorem"
+      },
+      {
+        "issue_number": 9863,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9863",
+        "state": "open",
+        "title": "feat(ErdosProblems/682): prove dickson_counterexample"
+      },
+      {
+        "issue_number": 8434,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8434",
+        "state": "open",
+        "title": "feat(OEIS/135508): partial results on McEachen's conjecture"
+      },
+      {
+        "issue_number": 8119,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8119",
+        "state": "open",
+        "title": "feat(OEIS/245211): prove prime and even variants and link Omega(n) <= 6 proofs"
+      },
+      {
+        "issue_number": 9703,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9703",
+        "state": "open",
+        "title": "Erdős #242: prove the reduction to odd primes"
+      },
+      {
+        "issue_number": 10032,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/10032",
+        "state": "closed",
+        "title": "feat(Arxiv/2404.02329): Fiori conjectures on the least prime in an arithmetic progression"
+      },
+      {
+        "issue_number": 8059,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8059",
+        "state": "open",
+        "title": "feat(Wikipedia): add prime, pseudoprime, and L-function conjectures"
+      },
+      {
+        "issue_number": 8022,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8022",
+        "state": "open",
+        "title": "add conjecture OEIS A249241"
+      },
+      {
+        "issue_number": 8719,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8719",
+        "state": "open",
+        "title": "feat(ErdosProblems/675): prove Erdos675.erdos_675.parts.ii constructively"
+      },
+      {
+        "issue_number": 4479,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/4479",
+        "state": "open",
+        "title": "fix(ErdosProblems/307): Fix false theorem and add finite barrier for primes ≤ 11"
+      },
+      {
+        "issue_number": 9165,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9165",
+        "state": "open",
+        "title": "feat(GreensOpenProblems/67): add Green's Open Problem 67"
+      },
+      {
+        "issue_number": 10079,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/10079",
+        "state": "open",
+        "title": "Add arXiv 2202.08116: density of the gcd(m, sigma(m^2)) = gcd(m^2, sigma(m^2)) set"
+      },
+      {
+        "issue_number": 8386,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/8386",
+        "state": "open",
+        "title": "feat(OEIS): add solved divisor-sum variants for A245211 and A245212"
+      },
+      {
+        "issue_number": 9762,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/9762",
+        "state": "open",
+        "title": "feat(OEIS/51237): Lexicographically earliest prime pyramid"
+      }
+    ],
+    "\"OeisA34693\"": [
+      {
+        "issue_number": 1150,
+        "url": "https://github.com/google-deepmind/formal-conjectures/pull/1150",
+        "state": "closed",
+        "title": "conjectures from OEIS 034693"
+      }
+    ],
+    "\"OeisA11545\"": []
+  }
+}

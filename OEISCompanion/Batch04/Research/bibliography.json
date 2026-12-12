@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "topic": "Least prime in an arithmetic progression",
+  "scope": "Bibliographic leads only. The actual inputs used in each proof and their exact locations are in the notes for the corresponding sequence.",
+  "arxiv": [
+    {
+      "title": "Goldbach Conjecture and the least prime number in an arithmetic progression",
+      "url": "https://arxiv.org/abs/0812.4610v7"
+    },
+    {
+      "title": "The problem of the least prime number in an arithmetic progression and its applications to Goldbach's conjecture",
+      "url": "https://arxiv.org/abs/0912.0147v3"
+    },
+    {
+      "title": "Fourier optimization, the least quadratic non-residue, and the least prime in an arithmetic progression",
+      "url": "https://arxiv.org/abs/2404.08380v2"
+    },
+    {
+      "title": "Beyond the Riemann Hypothesis bounds: A pair-correlation approach to the least prime in arithmetic progression and the smallest quadratic non-residue",
+      "url": "https://arxiv.org/abs/2607.14515v1"
+    },
+    {
+      "title": "The Least Prime in Arithmetic an Progression",
+      "url": "https://arxiv.org/abs/2404.02329v1"
+    },
+    {
+      "title": "The Least Prime Number in a Beatty Sequence",
+      "url": "https://arxiv.org/abs/1512.08382v2"
+    }
+  ],
+  "consensus": [
+    {
+      "title": "Fourier optimization, the least quadratic non-residue, and the least prime in an arithmetic progression",
+      "url": "https://consensus.app/papers/details/w:a2ba620b-ebca-4979-a1c8-479174e49ada/"
+    },
+    {
+      "title": "The Least Prime Congruent to One Modulo n",
+      "url": "https://consensus.app/papers/details/w:1f2ebcb8-bd2d-4c78-a660-d2f33d36e4b9/"
+    },
+    {
+      "title": "Sifting for small primes from an arithmetic progression",
+      "url": "https://consensus.app/papers/details/w:a2b5ab5f-b39b-4332-8862-40a20fd7d7ef/"
+    },
+    {
+      "title": "A conditional bound for the least prime in an arithmetic progression",
+      "url": "https://consensus.app/papers/details/w:0927a5a8-08c4-4908-ac4c-7608c2efd3e7/"
+    },
+    {
+      "title": "Refinements to the prime number theorem for arithmetic progressions",
+      "url": "https://consensus.app/papers/details/w:18d78cbf-f303-419a-ba2e-2abab78b1e89/"
+    },
+    {
+      "title": "The exceptional set of Goldbach problem and Linnik's constant",
+      "url": "https://consensus.app/papers/details/w:285fabcc-b75c-467b-ba3e-a382837538cb/"
+    }
+  ]
+}

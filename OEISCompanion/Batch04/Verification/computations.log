@@ -1,0 +1,46 @@
+
+--- pi ---
+A011545 n=0..50000: 50001 nonsquares, 50001 empty intervals
+Exact square roots after modular sieve: 0. Longest run of 9s: 6.
+SHA256 of digits (including 3, no dot, through n=limit): c330a1682b2ecb5907a1e4819b49b9a920223b3318c4dab73243d0afe2cc2ac1
+
+--- practical ---
+Range 1 to 1000000
+Independent exact subset-sum check through 2000
+Practical n 97385
+Practical a(n) 6484
+Failures of the implication 0
+Among inputs with practical denominator (counts overlap)
+  squarefree gcd 2011
+  cubic bound 6465
+  cubic bound after extracting the power of two 6484
+  union of the three conditions 6484
+First inputs outside all three sufficient conditions []
+
+--- hankel ---
+D(0..22) = [1, 2, 1, -2, 0, 288, -1728, -26240, 222272, 1636864, -8434688, -61820416, 238704640, 544024576, 3294658560, -71814283264, 359994671104, 17294535000064, 302441193013248, -2311203985948672, -11313883306262528, -31078379553816576, 26574426771056230400]
+q = 10000019, N = 100000, largest prime = 2750131
+zeros modulo q in [0,N] = [4], D(N) modulo q = 9712190
+SHA256 of residues D(0)..D(N), uint32 little endian = e1b3f02bc2e44df69188d3bc06b08f8cceac64bf440126abbd238aa1b9c0457e
+
+--- least ---
+At n=19, k=10, p=191. The exponent 0.74 fails.
+Checked 1 <= n <= 2000000, weak bounds only at n >= 2. No failures.
+Max (k-1)^4/n^3 = 6561/6859 at n=19
+Max k = 192 first at n=1415551
+Max p = 358546141 first at n=1991923
+
+--- asymptotic ---
+y= 7 Q=    210 a(Q+1)= 10 casos=260 desplazados=208 con_menos_supervivientes=108
+y=11 Q=   2310 a(Q+1)= 12 casos=260 desplazados=216 con_menos_supervivientes=105
+y=13 Q=  30030 a(Q+1)= 18 casos=260 desplazados=199 con_menos_supervivientes=100
+y=17 Q= 510510 a(Q+1)= 18 casos=260 desplazados=210 con_menos_supervivientes=97
+y=19 Q=9699690 a(Q+1)= 40 casos=260 desplazados=210 con_menos_supervivientes=100
+
+--- home ---
+2..1000000: 921501 composite steps and 78498 fixed primes
+minimum squared gap / n = 3960100/330007 at n=330007, S(n)=331997
+2..10000: 5578 reached a prime, 4421 stopped above 100000000
+longest completed (steps, seed, prime) = (9, 2995, 8833823)
+first ten seeds stopped at cutoff = [8, 20, 40, 44, 48, 49, 64, 65, 77, 78]
+two small steps: 1110910693 -> 1111799929 -> 1111999991, recovered using (100000, 100000, 71, 1)
