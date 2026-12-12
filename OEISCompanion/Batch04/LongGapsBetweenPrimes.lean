@@ -16,7 +16,37 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Mathlib
+-- Only the module imports have been narrowed for the local build.
+import Mathlib.Analysis.SumIntegralComparisons
+import Mathlib.Data.Nat.ChineseRemainder
+import Mathlib.NumberTheory.Chebyshev
+import Mathlib.NumberTheory.EulerProduct.Basic
+import Mathlib.NumberTheory.Primorial
+import Mathlib.NumberTheory.Bertrand
+import Mathlib.Data.Nat.Nth
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.Choose
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SimpRw
+import Mathlib.Tactic.Tauto
+import Mathlib.Data.Int.CardIntervalMod
+import Mathlib.NumberTheory.Harmonic.Bounds
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.Data.ZMod.QuotientRing
+import Mathlib.Analysis.PSeries
 
 namespace LongGapsBetweenPrimes
 noncomputable section

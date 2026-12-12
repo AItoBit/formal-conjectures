@@ -1,0 +1,27 @@
+{
+  "url": "https://github.com/google-deepmind/formal-conjectures/pull/10270",
+  "head": "f71bdac3d43d7e4d4f80664b3bb7e48e140f44c6",
+  "changed_files": 1,
+  "additions": 40,
+  "deletions": 0,
+  "checks": [
+    {
+      "id": 48967310321,
+      "name": "Check Copyright Header",
+      "conclusion": "success",
+      "url": "https://github.com/google-deepmind/formal-conjectures/actions/runs/48967310321"
+    },
+    {
+      "id": 48967310306,
+      "name": "Google GitHub Admin: Actions Workflow Security Scan",
+      "conclusion": "success",
+      "url": "https://github.com/google-deepmind/formal-conjectures/actions/runs/48967310306"
+    },
+    {
+      "id": 48967310319,
+      "name": "Build Lean project and deploy docs",
+      "conclusion": "success",
+      "url": "https://github.com/google-deepmind/formal-conjectures/actions/runs/48967310319"
+    }
+  ]
+}

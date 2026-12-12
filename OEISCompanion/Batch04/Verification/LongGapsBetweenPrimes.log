@@ -1,0 +1,38 @@
+typeclass inference of Nonempty took 128ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 267ms
+interpretation of Mathlib.Meta.Positivity.evalNatCast._lam_1._boxed took 174ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 149ms
+interpretation of Mathlib.Tactic.Tauto._aux_Mathlib_Tactic_Tauto___elabRules_Mathlib_Tactic_Tauto_tauto_1._boxed took 121ms
+tactic execution of Mathlib.Tactic.nlinarith took 146ms
+simp took 368ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 141ms
+tactic execution of Mathlib.Tactic.nlinarith took 129ms
+tactic execution of Mathlib.Tactic.nlinarith took 139ms
+tactic execution of Mathlib.Tactic.nlinarith took 103ms
+tactic execution of Mathlib.Tactic.nlinarith took 130ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 421ms
+tactic execution of Lean.Parser.Tactic.exact took 129ms
+typeclass inference of Nonempty took 174ms
+typeclass inference of Nonempty took 112ms
+type checking took 114ms
+simp took 185ms
+simp took 177ms
+typeclass inference of Nonempty took 104ms
+typeclass inference of Nonempty took 103ms
+simp took 241ms
+typeclass inference of Nonempty took 114ms
+simp took 667ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 287ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 124ms
+typeclass inference of Nonempty took 118ms
+simp took 125ms
+tactic execution of Mathlib.Tactic.nlinarith took 263ms
+tactic execution of Mathlib.Tactic.nlinarith took 497ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 589ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 972ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 241ms
+tactic execution of Mathlib.Tactic.nlinarith took 329ms
+tactic execution of Mathlib.Tactic.nlinarith took 498ms
+interpretation of Mathlib.Tactic._aux_Mathlib_Tactic_Linarith_Frontend___elabRules_Mathlib_Tactic_nlinarith_1._boxed took 204ms
+'LongGapsBetweenPrimes.long_prime_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 485ms

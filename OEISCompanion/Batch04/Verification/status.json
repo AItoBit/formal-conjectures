@@ -1,0 +1,25 @@
+{
+  "computations_exit_code": 0,
+  "computations_sha256": "d01aa91f29f1cba954b100baf045d4275d1911c4159ec08925cda0c9f869d4ca",
+  "LongGapsBetweenPrimes": {
+    "source_sha256": "ded8a0223779766f85cd55f8dcc678b64e273e0bcf8a6b83a3beff19d8096612",
+    "log_sha256": "a1e4e789d8fd826caf7dd65da7a3175c856908a00dff6d966cf16657ed5a030c",
+    "olean_sha256": "6e0156161c00057d597b5b76c3a1de94203d886fa11586ecaf11b5bf3bc856bd",
+    "exit_code": 0,
+    "command": "lean -j1 -DElab.async=false -DwarningAsError=true -o LongGapsBetweenPrimes.olean --profile .lean"
+  },
+  "OEIS": {
+    "source_sha256": "7b7efbd44533214de5d04a3719919e4b485955436e6648b46e96da7b11e517c4",
+    "log_sha256": "beac0cb3456a036ff39be6e54507f903858edacb4fb444cccd292a1284447fed",
+    "olean_sha256": "45c6ec963abcb9e334b6c5e96bba9dc527df659365cf15feae3f27be86bf1533",
+    "exit_code": 0,
+    "command": "lean -j1 -DElab.async=false -DwarningAsError=true -o OEIS.olean .lean"
+  },
+  "Greathouse": {
+    "source_sha256": "14d2148726158599dccd36d9f72b243110b5e5d1bf4d5d86ee36d6faa9589bcd",
+    "log_sha256": "41d2fa5c3aa256fede0d92ab8d33f1cf4d60baf6018c63e2b54b91fb18755818",
+    "olean_sha256": "1a920818b8716bce5d50668d91acc515b2c9500cebab6d48bdfe3e74b249a46a",
+    "exit_code": 0,
+    "command": "lean -j1 -DElab.async=false -DwarningAsError=true -o Greathouse.olean .lean"
+  }
+}

@@ -46,9 +46,10 @@ lemma exists_reciprocal_roots {p k Q b : ℕ} (hp : p.Prime) (hQ : Q.Coprime p)
     have hs' : (s i : ZMod p) ≠ 0 := fun h =>
       Nat.not_dvd_of_pos_of_lt (hsmall i).1 (hsmall i).2 ((ZMod.natCast_eq_zero_iff _ p).mp h)
     field_simp
-    <;> ring
+    ring
 
 
+set_option maxHeartbeats 800000 in
 /-- The sparse stage uses the simultaneous roots lemma on the new family of forms. -/
 theorem short_products : ∀ᶠ x : ℝ in Filter.atTop,
     ∀ H : ℕ, x < H → (H : ℝ) ≤ x * (Real.log x) ^ 2 →
@@ -113,6 +114,7 @@ theorem short_products : ∀ᶠ x : ℝ in Filter.atTop,
     exact (hprime.eq_one_or_self_of_dvd _ hdvd).elim hpprime.ne_one (ne_of_lt hlt)
 
 
+set_option maxHeartbeats 800000 in
 /-- Moving the start back to the last unit can only reduce the number of survivors. -/
 theorem cover_from_unit (y H : ℕ) (c : ℕ → ℕ) (hc : ∀ p ∈ y.primesLE, c p < p) :
     ∃ r : ℕ, r.Coprime (primorial y) ∧
@@ -169,6 +171,7 @@ theorem cover_from_unit (y H : ℕ) (c : ℕ → ℕ) (hc : ∀ p ∈ y.primesLE
     change r + i - B = r + j - B at he
     omega
 
+set_option maxHeartbeats 800000 in
 /-- Large values with a controlled input, at the full covering length. -/
 theorem eventually_high_a : ∀ᶠ x : ℝ in Filter.atTop,
     ∃ n : ℕ, primorial ⌊x⌋₊ ≤ n ∧ (n : ℝ) ≤ Real.exp (8 * x) ∧
@@ -245,6 +248,7 @@ namespace OeisA34693
 
 open Filter LongGapsBetweenPrimes
 
+set_option maxHeartbeats 800000 in
 /-- Even after rounding, the covering length dominates every fixed multiple
 of x log x. Retaining the third iterated logarithm suffices. -/
 theorem cover_dominates (C : ℝ) :
@@ -293,6 +297,7 @@ theorem scale_le_of_le_exp {x y : ℝ} (hx : 8 ≤ x) (hy : 0 < y)
     _ ≤ 8*x * (2 * Real.log x) := mul_le_mul h1 h2 (Real.log_pos hl).le (by positivity)
     _ = _ := by ring
 
+set_option maxHeartbeats 800000 in
 /-- A family of witnesses with the stated size control disproves the big-O
 conjecture and proves unboundedness for arbitrarily large indices. -/
 theorem targets_of_cover

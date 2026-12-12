@@ -1,0 +1,11 @@
+{
+  "repo": "google-deepmind/formal-conjectures",
+  "revision": "46e2dd1dea3172a525af7c063578e4a2ff2c0513",
+  "path": "FormalConjectures/OEIS/34693.lean",
+  "file_sha256": "8d4952e754da765e3d7ce88b888967a3ff2986cd4f022bc3cad5c15065d17f01",
+  "definition": "noncomputable def a (n : ℕ) : ℕ := Nat.nth (fun k ↦ (k * n + 1).Prime) 0",
+  "types": {
+    "a_unbounded": "¬BddAbove (Set.range fun n ↦ a n / (Real.log n * Real.log (Real.log n)))",
+    "a_isBigO": "(fun n ↦ (a n : ℝ)) =O[atTop] (fun n ↦ Real.log n * Real.log (Real.log n))"
+  }
+}

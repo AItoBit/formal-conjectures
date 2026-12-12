@@ -3,8 +3,10 @@ The sequence and statement definitions are adapted from The Formal Conjectures A
 google-deepmind/formal-conjectures at 46e2dd1dea3172a525af7c063578e4a2ff2c0513,
 under the Apache License, Version 2.0.
 
-LongGapsBetweenPrimes.lean is the original formalization by OpenAI, Apache-2.0.
+LongGapsBetweenPrimes.lean is adapted from OpenAI, Apache-2.0.
+The only change replaces the umbrella Mathlib import with the specific modules
+listed in Verification/lean-imports.txt. All mathematical declarations are unchanged.
 https://github.com/openai/LongGapsBetweenPrimes/blob/03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b/LongGapsBetweenPrimes.lean
-SHA-256 c0061db0f6b6c8e379d002a56eec14425368e959d3d3641a4e7aad481f069625
+Upstream SHA-256 c0061db0f6b6c8e379d002a56eec14425368e959d3d3641a4e7aad481f069625
 Greathouse.lean adapts the construction to a new family of linear forms.
 The mathematical paper and individual attributions appear in Research/.

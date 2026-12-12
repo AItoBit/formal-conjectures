@@ -63,30 +63,31 @@
     "oeis": "A034693",
     "original": "OeisA34693.a_isBigO",
     "target": "OeisA34693.target3",
-    "status": "partial",
-    "sections": "Asymptotic",
+    "status": "refuted",
+    "sections": "Greathouse",
     "notes": "Research/asymptotic/notes.md",
     "lemmas": [
-      "OeisA34693.target3_iff_bounded",
-      "OeisA34693.target4_iff_not_target3"
+      "OeisA34693.target4_iff_not_target3",
+      "OeisA34693.not_a_isBigO"
     ],
-    "result": "La cota asintótica equivale a que el conjunto de cocientes esté acotado superiormente, incluidas las excepciones iniciales.",
-    "gap": "Completar la verificación de la adaptación de la criba para negar la cota."
+    "result": "Se refuta la cota a(n) = O(log n log log n). La cobertura por primos pequeños y una criba de raíces simultáneas dan valores por encima de cualquier constante multiplicativa.",
+    "gap": "Se refuta la formulación de Ordowski. La negación no da un contraejemplo a las cotas puntuales de Murthy y Pe."
   },
   {
     "oeis": "A034693",
     "original": "OeisA34693.a_unbounded",
     "target": "OeisA34693.target4",
-    "status": "partial",
-    "sections": "Asymptotic",
+    "status": "proved",
+    "sections": "Greathouse",
     "notes": "Research/asymptotic/notes.md",
     "lemmas": [
-      "OeisA34693.target4_iff_arbitrarily_large",
-      "OeisA34693.block_transfer",
-      "OeisA34693.frequent_log_lower"
+      "OeisA34693.short_products",
+      "OeisA34693.cover_from_unit",
+      "OeisA34693.eventually_high_a",
+      "OeisA34693.a_unbounded"
     ],
-    "result": "La contra-conjetura exige superar cualquier múltiplo de log n log log n en índices arbitrariamente grandes. Se transfieren huecos entre residuos invertibles a cotas para el multiplicador mínimo.",
-    "gap": "Conectar la cobertura parcial y las raíces simultáneas con la cota de crecimiento en Lean."
+    "result": "Se demuestra la contra-conjetura de Greathouse. Para todo C y N hay un índice n ≥ N con a(n) > C log n log log n. La adaptación de la criba usa las raíces recíprocas de los multiplicadores.",
+    "gap": "Se obtiene falta de cota superior. El cociente no tiene por qué tender a infinito a lo largo de todos los índices."
   },
   {
     "oeis": "A034693",

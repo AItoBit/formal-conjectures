@@ -1,0 +1,45 @@
+OeisA34693.exists_reciprocal_roots {p k Q b : ℕ} (hp : Nat.Prime p) (hQ : Q.Coprime p) (s : Fin k → ℕ)
+  (hs : Function.Injective s) (hsmall : ∀ (i : Fin k), 0 < s i ∧ s i < p) :
+  ∃ root, Function.Injective root ∧ ∀ (n : ℕ) (i : Fin k), n % p = ↑(root i) → p ∣ (b + Q * (n + 1)) * s i + 1
+'OeisA34693.exists_reciprocal_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.short_products :
+  ∀ᶠ (x : ℝ) in Filter.atTop,
+    ∀ (H : ℕ),
+      x < ↑H →
+        ↑H ≤ x * Real.log x ^ 2 →
+          ∀ S ⊆ Finset.Icc 1 H,
+            ↑S.card ≤ LongGapsBetweenPrimes.sieveDelta * x →
+              ∀ b < primorial ⌊x⌋₊,
+                ∃ t, 1 ≤ t ∧ ↑t ≤ Real.exp x ∧ ∀ s ∈ S, ¬Nat.Prime ((b + primorial ⌊x⌋₊ * t) * s + 1)
+'OeisA34693.short_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.cover_from_unit (y H : ℕ) (c : ℕ → ℕ) (hc : ∀ p ∈ y.primesLE, c p < p) :
+  ∃ r,
+    r.Coprime (primorial y) ∧
+      {k ∈ Finset.Icc 1 H | (r + k).Coprime (primorial y)}.card ≤
+        (LongGapsBetweenPrimes.survivors (Finset.Icc 1 H) y.primesLE c).card
+'OeisA34693.cover_from_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.eventually_high_a :
+  ∀ᶠ (x : ℝ) in Filter.atTop,
+    ∃ n,
+      primorial ⌊x⌋₊ ≤ n ∧
+        ↑n ≤ Real.exp (8 * x) ∧ LongGapsBetweenPrimes.coverLength LongGapsBetweenPrimes.coverEta x < OeisA34693.a n
+'OeisA34693.eventually_high_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.cover_dominates (C : ℝ) :
+  ∀ᶠ (x : ℝ) in Filter.atTop,
+    C * (16 * x * Real.log x) ≤ ↑(LongGapsBetweenPrimes.coverLength LongGapsBetweenPrimes.coverEta x)
+'OeisA34693.cover_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.scale_le_of_le_exp {x y : ℝ} (hx : 8 ≤ x) (hy : 0 < y) (hl : 1 < Real.log y) (hu : y ≤ Real.exp (8 * x)) :
+  OeisA34693.scale y ≤ 16 * x * Real.log x
+'OeisA34693.scale_le_of_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.targets_of_cover
+  (h :
+    ∀ᶠ (x : ℝ) in Filter.atTop,
+      ∃ n,
+        primorial ⌊x⌋₊ ≤ n ∧
+          ↑n ≤ Real.exp (8 * x) ∧ LongGapsBetweenPrimes.coverLength LongGapsBetweenPrimes.coverEta x < OeisA34693.a n) :
+  OeisA34693.target4 ∧ ¬OeisA34693.target3
+'OeisA34693.targets_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.a_unbounded : ¬BddAbove (Set.range fun n => ↑(OeisA34693.a n) / (Real.log ↑n * Real.log (Real.log ↑n)))
+'OeisA34693.a_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA34693.not_a_isBigO : ¬(fun n => ↑(OeisA34693.a n)) =O[Filter.atTop] fun n => Real.log ↑n * Real.log (Real.log ↑n)
+'OeisA34693.not_a_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
