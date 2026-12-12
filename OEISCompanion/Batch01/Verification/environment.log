@@ -1,0 +1,13 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Formal Conjectures 9c07ad104a66d835e6318480010d5c17f940adec
+100644 blob e20c6d23ea4041e9ee29a9890b26f01e5aa02e6c	FormalConjectures/OEIS/108129.lean
+100644 blob 8af5b81bf20ab3eabfac4fd3d0ca40e63ef691b5	FormalConjectures/OEIS/109908.lean
+100644 blob 1ed331b40232f9bf852f80185300953dd44465a0	FormalConjectures/OEIS/109909.lean
+100644 blob db8111b6992e0c31c140538ebe449128ed8de872	FormalConjectures/OEIS/110835.lean
+100644 blob 15f0410f29029725f8425609ad3578bc1337c834	FormalConjectures/OEIS/119563.lean
+100644 blob 6f8053f11318bcf749c08374408c1e9ed0587255	FormalConjectures/OEIS/4290.lean
+100644 blob 6d796d4ab5897909d1bc8c37d62d792a372b7b36	FormalConjectures/OEIS/7013.lean
+100644 blob 9816603dbcfe92a9c9a473dd60a850777020bb8d	FormalConjectures/OEIS/78729.lean
+100644 blob acf0f04a08d75127b1bd62be37e666ca1bbd249e	FormalConjectures/OEIS/87207.lean

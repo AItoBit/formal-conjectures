@@ -1,0 +1,7 @@
+MurthyOptimization.negative_minimum (l r : ℕ) (hl : 0 < l) (P : ℝ) (hP : 0 < P) :
+  (∀ (y : Fin l → ℝ), -↑l / 4 ≤ MurthyOptimization.objective y) ∧
+    ∃ x y u z,
+      MurthyOptimization.feasible P x y u z ∧
+        MurthyOptimization.objective y = -↑l / 4 ∧ MurthyOptimization.objective y < 0
+'MurthyOptimization.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MurthyOptimization.negative_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

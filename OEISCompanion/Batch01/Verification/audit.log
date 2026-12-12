@@ -1,0 +1,314 @@
+def OeisA109908.target : Prop :=
+∀ n > 3, OeisA109908.a n > 0
+def OeisA109909.target : Prop :=
+∀ n > 3, OeisA109909.a n > 0
+def OeisA78729.target : Prop :=
+∀ (n : ℕ), 0 < n → (OeisA78729.a n = 0 ↔ n = 4)
+def OeisA108129.target : Prop :=
+OeisA108129.a 254602 = -1 ∧ ∀ (n : ℕ), 1 ≤ n ∧ n < 254602 → OeisA108129.a n ≠ -1
+def OeisA87207.target : Prop :=
+∀ (n : ℕ), ∃ k, OeisA87207.a^[k] n = 0
+def OeisA4290.target : Prop :=
+∀ (k n : ℕ), n < 10 ^ k - 1 → OeisA4290.a n < OeisA4290.a (10 ^ k - 1)
+def OeisA110835.target : Prop :=
+∀ n > 0, OeisA110835.a n ≥ n
+def OeisA119563.target : Prop :=
+{n | Nat.Prime (OeisA119563.a n)}.Infinite
+def OeisA7013.target : Prop :=
+∀ (n : ℕ), Nat.Prime (OeisA7013.a n)
+OeisA87207.collapse_two (e c : ℕ) : OeisA87207.a (2 ^ (e + 1) * c) = OeisA87207.a (2 * c)
+'OeisA87207.collapse_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.mask_terminates (e c : ℕ) (hc : c ≤ 18) : OeisA87207.a^[6] (2 ^ e * c) = 0
+'OeisA87207.mask_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.window_mask {n m w : ℕ} (h : OeisA87207.RankWindow n m w) : ∃ c < 2 ^ w, OeisA87207.a n = 2 ^ m * c
+'OeisA87207.window_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.four_ranks_terminate {n m : ℕ} (h : OeisA87207.RankWindow n m 4) : OeisA87207.a^[7] n = 0
+'OeisA87207.four_ranks_terminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.seven_is_sharp : OeisA87207.RankWindow 231 1 4 ∧ OeisA87207.a^[6] 231 = 1 ∧ OeisA87207.a^[7] 231 = 0
+'OeisA87207.seven_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.five_ranks_alternatives {n m : ℕ} (h : OeisA87207.RankWindow n m 5) :
+  OeisA87207.a^[7] n = 0 ∨ 0 < m ∧ (OeisA87207.a n = 2 ^ m * 19 ∨ OeisA87207.a n = 2 ^ m * 31)
+'OeisA87207.five_ranks_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.two_dvd_of_odd {n : ℕ} (hn : Odd n) : 2 ∣ OeisA87207.a n
+'OeisA87207.two_dvd_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.target_iff_residual :
+  OeisA87207.target ↔ ∀ (c : ℕ), Odd c → OeisA87207.Residual c → ∃ k, OeisA87207.a^[k] (2 * c) = 0
+'OeisA87207.target_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.avoids_primes_25 :
+  ¬Nat.Prime 25 ∧ (∀ (j : ℕ), 2 ^ j ≠ 25) ∧ (∀ (k : ℕ), ¬Nat.Prime (OeisA87207.a^[k] 25)) ∧ OeisA87207.a^[3] 25 = 0
+'OeisA87207.avoids_primes_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.coprime_terms {i j : ℕ} (hij : i < j) : (OeisA7013.a i).Coprime (OeisA7013.a j)
+'OeisA7013.coprime_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.factor_constraint {n p : ℕ} (hn : 0 < n) (hp : Nat.Prime p) (hd : p ∣ OeisA7013.a (n + 1)) :
+  ∃ g, 2 ≤ g ∧ g ∣ OeisA7013.a n ∧ 2 * g ∣ p - 1
+'OeisA7013.factor_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.minFac_growth {n : ℕ} (hn : 0 < n) : 2 * (OeisA7013.a n).minFac + 1 ≤ (OeisA7013.a (n + 1)).minFac
+'OeisA7013.minFac_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.exponential_lower (n : ℕ) : 2 ^ (n + 2) ≤ (OeisA7013.a (n + 1)).minFac + 1
+'OeisA7013.exponential_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.prime_predecessor {n p : ℕ} (hn : 0 < n) (ha : Nat.Prime (OeisA7013.a n)) (hp : Nat.Prime p)
+  (hd : p ∣ OeisA7013.a (n + 1)) : 2 * OeisA7013.a n ∣ p - 1
+'OeisA7013.prime_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.c4_prime : Nat.Prime (OeisA7013.a 4)
+'OeisA7013.c4_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA7013.c5_divisor {p : ℕ} (hp : Nat.Prime p) (hd : p ∣ OeisA7013.a 5) :
+  340282366920938463463374607431768211454 ∣ p - 1
+'OeisA7013.c5_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A109908.same_sequence : OeisA109908.a = Pinned.A109908.a
+'Pinned.A109908.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A109908.same_question : OeisA109908.target ↔ Pinned.A109908.target
+'Pinned.A109908.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A109909.same_sequence : OeisA109909.a = Pinned.A109909.a
+'Pinned.A109909.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A109909.same_question : OeisA109909.target ↔ Pinned.A109909.target
+'Pinned.A109909.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A78729.same_sequence : OeisA78729.a = Pinned.A78729.a
+'Pinned.A78729.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A78729.same_question : OeisA78729.target ↔ Pinned.A78729.target
+'Pinned.A78729.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A78729.product_parsing (n : ℕ) :
+  OeisA78729.a n = if h : ∃ k, 0 < k ∧ Nat.Prime (∏ i ∈ Finset.range n, (k + i + 1) + 1) then Nat.find h else 0
+'Pinned.A78729.product_parsing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A108129.same_sequence : OeisA108129.a = Pinned.A108129.a
+'Pinned.A108129.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A108129.same_question : OeisA108129.target ↔ Pinned.A108129.target
+'Pinned.A108129.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A87207.same_sequence : OeisA87207.a = Pinned.A87207.a
+'Pinned.A87207.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A87207.same_question : OeisA87207.target ↔ Pinned.A87207.target
+'Pinned.A87207.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A4290.same_sequence : OeisA4290.a = Pinned.A4290.a
+'Pinned.A4290.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A4290.same_question : OeisA4290.target ↔ Pinned.A4290.target
+'Pinned.A4290.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A110835.same_sequence : OeisA110835.a = Pinned.A110835.a
+'Pinned.A110835.same_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A110835.same_question : OeisA110835.target ↔ Pinned.A110835.target
+'Pinned.A110835.same_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pinned.A119563.same_sequence : OeisA119563.a = Pinned.A119563.a
+'Pinned.A119563.same_sequence' depends on axioms: [propext]
+Pinned.A119563.same_question : OeisA119563.target ↔ Pinned.A119563.target
+'Pinned.A119563.same_question' depends on axioms: [propext]
+Pinned.A7013.same_sequence : OeisA7013.a = Pinned.A7013.a
+'Pinned.A7013.same_sequence' depends on axioms: [propext, Quot.sound]
+Pinned.A7013.same_question : OeisA7013.target ↔ Pinned.A7013.target
+'Pinned.A7013.same_question' depends on axioms: [propext, Quot.sound]
+OeisA4290.Szero {n : ℕ} (c : ZMod n) (t : ℕ) : 0 ∈ OeisA4290.S c t
+'OeisA4290.Szero' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.Ssplit {n : ℕ} (c : ZMod n) (i j : ℕ) : OeisA4290.S c (i + j) = OeisA4290.S c i + OeisA4290.S (c * 10 ^ i) j
+'OeisA4290.Ssplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.Sdecimal {n : ℕ} (c : ZMod n) {k x : ℕ} (h : x < 10 ^ k) : c * ↑x ∈ 9 • OeisA4290.S c k
+'OeisA4290.Sdecimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.nine_covers {n : ℕ} [NeZero n] {k : ℕ} (hk : n ≤ 10 ^ k) {c : ZMod n} (hc : IsUnit c) :
+  9 • OeisA4290.S c k = Finset.univ
+'OeisA4290.nine_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.growth_step {n : ℕ} [NeZero n] {k : ℕ} (hk : n ≤ 10 ^ k) (h10 : IsUnit 10) {c : ZMod n} (hc : IsUnit c)
+  (j : ℕ) : n * (OeisA4290.S c j).card ^ 8 ≤ (OeisA4290.S c (j + k)).card ^ 9
+'OeisA4290.growth_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.growth_iter {n : ℕ} [NeZero n] {k : ℕ} (hk : n ≤ 10 ^ k) (h10 : IsUnit 10) {c : ZMod n} (hc : IsUnit c)
+  (r : ℕ) : n ^ 9 ^ r ≤ (OeisA4290.S c (k * r)).card ^ 9 ^ r * n ^ 8 ^ r
+'OeisA4290.growth_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.half {n : ℕ} [NeZero n] {k r : ℕ} (hk : n ≤ 10 ^ k) (h10 : IsUnit 10) {c : ZMod n} (hc : IsUnit c)
+  (hr : n ^ 8 ^ r < 2 ^ 9 ^ r) : n < 2 * (OeisA4290.S c (k * r)).card
+'OeisA4290.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.large_sum {n : ℕ} [NeZero n] {A B : Finset (ZMod n)} (ha : n < 2 * A.card) (hb : n < 2 * B.card)
+  (z : ZMod n) : z ∈ A + B
+'OeisA4290.large_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.prepend {x b t : ℕ} (hx : x < 10 ^ t) (hg : OeisA4290.Good x) (hb : b = 0 ∨ b = 1) :
+  b + 10 * x < 10 ^ (t + 1) ∧ OeisA4290.Good (b + 10 * x)
+'OeisA4290.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.Srep {n : ℕ} {c z : ZMod n} {t : ℕ} (h : z ∈ OeisA4290.S c t) : ∃ x < 10 ^ t, OeisA4290.Good x ∧ c * ↑x = z
+'OeisA4290.Srep' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.coprime_witness {n : ℕ} [NeZero n] {k r : ℕ} (hk : n ≤ 10 ^ k) (h10 : Nat.Coprime 10 n)
+  (hr : n ^ 8 ^ r < 2 ^ 9 ^ r) : ∃ x < 10 ^ (k * r + k * r + 1), 0 < x ∧ n ∣ x ∧ OeisA4290.Good x
+'OeisA4290.coprime_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.reduce_witness (k r u : ℕ) {m : ℕ} (hm : 0 < m) (hk : m ≤ 10 ^ k) (hu : m ≤ 2 ^ u)
+  (hr : m ^ 8 ^ r < 2 ^ 9 ^ r) : ∃ x < 10 ^ (k * r + k * r + 1 + u), 0 < x ∧ m ∣ x ∧ OeisA4290.Good x
+'OeisA4290.reduce_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.logarithmic_blocks {k t m : ℕ} (hm : 0 < m) (hk : m ≤ 10 ^ k) (ht : 4 * k < 2 ^ t) :
+  OeisA4290.a m < 10 ^ (12 * k * t + 4 * k + 1)
+'OeisA4290.logarithmic_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.strict_record_prefix {j t k : ℕ} (ht : 4 * j < 2 ^ t) (hl : 12 * j * t + 4 * j + 1 < 9 * k) (m : ℕ) :
+  m ≤ 10 ^ j → OeisA4290.a m < OeisA4290.a (10 ^ k - 1)
+'OeisA4290.strict_record_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.bad_nonempty {n : ℕ} (hn : 0 < n) : (OeisA110835.bad n).Nonempty
+'OeisA110835.bad_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.lower_bound_iff {n b : ℕ} (hn : 0 < n) :
+  b ≤ OeisA110835.a n ↔ ∀ (m : ℕ), 0 < m → m < b → OeisA110835.hits Nat.Prime n m
+'OeisA110835.lower_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.two_le_a {n : ℕ} (hn : 0 < n) : 2 ≤ OeisA110835.a n
+'OeisA110835.two_le_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.square_window {x : ℕ} (hx : 0 < x) :
+  have k := x.sqrt + 1;
+  ∃ i j,
+    0 < j ∧ j < i ∧ i ≤ k + (2 * k).sqrt ∧ i ≤ j + 2 * (2 * i).sqrt ∧ x ≤ i * j ∧ i * (j + 1) ≤ x + k + 3 * (2 * k).sqrt
+'OeisA110835.square_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.subinterval {n m : ℕ} (hm : 0 < m) (hmn : m < n) (hfar : m + 6 * (2 * n).sqrt < n) :
+  ∃ i j, 0 < j ∧ j < i ∧ i < n ∧ i ≤ j + 2 * (2 * i).sqrt ∧ n * m ≤ i * j ∧ i * (j + 1) ≤ n * (m + 1)
+'OeisA110835.subinterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.subinterval_barrier {n m i j : ℕ} (hm : 0 < m) (hmn : m < n) (hji : j < i) (hin : i < n)
+  (hl : n * m ≤ i * j) (hu : i * (j + 1) ≤ n * (m + 1)) : 4 * n ≤ (n - m + 1) ^ 2
+'OeisA110835.subinterval_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.rows_iff_band (P : ℕ → Prop) (N : ℕ) :
+  (∀ n ≤ N, ∀ (m : ℕ), 0 < m → m < n → OeisA110835.hits P n m) ↔
+    ∀ n ≤ N, ∀ (m : ℕ), 0 < m → m < n → n ≤ m + 6 * (2 * n).sqrt → OeisA110835.hits P n m
+'OeisA110835.rows_iff_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.target_iff_band :
+  OeisA110835.target ↔ ∀ (n m : ℕ), 0 < m → m < n → n ≤ m + 6 * (2 * n).sqrt → OeisA110835.hits Nat.Prime n m
+'OeisA110835.target_iff_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.target_iff_H1 : OeisA110835.target ↔ OeisA110835.H1
+'OeisA110835.target_iff_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.oppermann_of_target (h : OeisA110835.target) (k : ℕ) (hk : 2 ≤ k) :
+  ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ k * k < p ∧ p < k * (k + 1) ∧ k * (k + 1) < q ∧ q < (k + 1) * (k + 1)
+'OeisA110835.oppermann_of_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.threshold_mem {x : ℕ} (hx : 0 < x) : OeisA110835.threshold x ∈ OeisA110835.ends x
+'OeisA110835.threshold_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.threshold_bounds {x : ℕ} (hx : 0 < x) :
+  have k := x.sqrt + 1;
+  x + k ≤ OeisA110835.threshold x ∧ OeisA110835.threshold x ≤ x + k + 3 * (2 * k).sqrt
+'OeisA110835.threshold_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.target_iff_threshold :
+  OeisA110835.target ↔ ∀ (x : ℕ), 0 < x → ∃ p, Nat.Prime p ∧ x ≤ p ∧ p ≤ OeisA110835.threshold x
+'OeisA110835.target_iff_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.target_of_short_intervals (h : ∀ (x : ℕ), 0 < x → ∃ p, Nat.Prime p ∧ x ≤ p ∧ p ≤ x + x.sqrt + 1) :
+  OeisA110835.target
+'OeisA110835.target_of_short_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.short_intervals_of_target (h : OeisA110835.target) (x : ℕ) (hx : 0 < x) :
+  have k := x.sqrt + 1;
+  ∃ p, Nat.Prime p ∧ x ≤ p ∧ p ≤ x + k + 3 * (2 * k).sqrt
+'OeisA110835.short_intervals_of_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA110835.lower_bound_of_backward_intervals {b n T u v : ℕ} (hn : 0 < n) (hT : T ≤ n) (hb : b ^ u ≤ n ^ v)
+  (h : ∀ (x d : ℕ), T ≤ x → x ^ u ≤ d ^ (u + v) → ∃ p, Nat.Prime p ∧ x ≤ p + d ∧ p ≤ x) : b ≤ OeisA110835.a n
+'OeisA110835.lower_bound_of_backward_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.max_iff (n : ℕ) : 0 < OeisA109908.a n ↔ Murthy.Hit n
+'Murthy.max_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.count_iff (n : ℕ) : 0 < OeisA109909.a n ↔ Murthy.Hit n
+'Murthy.count_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.targets_iff : OeisA109908.target ↔ OeisA109909.target
+'Murthy.targets_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.shifted_prime (p : ℕ) (hp : Nat.Prime p) : 0 < OeisA109908.a (p + 2) ∧ 0 < OeisA109909.a (p + 2)
+'Murthy.shifted_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.prescribe_mod (r q N : ℕ) (h : 4 ≤ r) (hq : 0 < q) : ∃ n, N < n ∧ 3 < n ∧ Murthy.First n r ∧ n ≡ r [MOD q]
+'Murthy.prescribe_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.prescribe_first (r N : ℕ) (hr : 1 ≤ r) : ∃ n, N < n ∧ 3 < n ∧ Murthy.First n r
+'Murthy.prescribe_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.infinitely_many_first (r : ℕ) (hr : 1 ≤ r) :
+  {n | 3 < n ∧ Murthy.First n r ∧ 0 < OeisA109908.a n ∧ 0 < OeisA109909.a n}.Infinite
+'Murthy.infinitely_many_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Murthy.delayed_in_every_progression (a q K : ℕ) (hq : 0 < q) :
+  {n |
+      n ≡ a [MOD q] ∧
+        3 < n ∧
+          0 < OeisA109908.a n ∧ 0 < OeisA109909.a n ∧ ∀ (j : ℕ), 1 ≤ j → j ≤ K → ¬Nat.Prime (Murthy.F n j)}.Infinite
+'Murthy.delayed_in_every_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+MurthyAudit.collision :
+  59 ∈ MurthyAudit.successful ∧
+    941 ∈ MurthyAudit.successful ∧ MurthyAudit.candidate 59 = 56519 ∧ MurthyAudit.candidate 941 = 56519
+'MurthyAudit.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+MurthyAudit.nonempty_remainder : 1009 ∈ MurthyAudit.remainder
+'MurthyAudit.nonempty_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+MurthyAudit.strict_overcount (U : Finset ℕ) :
+  U.card <
+    MurthyAudit.indices.card + MurthyAudit.successful.card +
+      (U \ (MurthyAudit.indices ∪ Finset.image MurthyAudit.candidate MurthyAudit.successful)).card
+'MurthyAudit.strict_overcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.prime_power_image {n : ℕ} (h : IsPrimePow n) : ∃ e, OeisA87207.a n = 2 ^ e
+'OeisA87207.prime_power_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.three_steps {n : ℕ} (h : IsPrimePow n) : OeisA87207.a^[3] n = 0
+'OeisA87207.three_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.non_power_stays_large {n : ℕ} (hn : 2 ≤ n) (h : ¬IsPrimePow n) : 2 ≤ OeisA87207.a n
+'OeisA87207.non_power_stays_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.hits_zero_iff_prime_power (n : ℕ) (hn : 2 ≤ n) :
+  (∃ k, OeisA87207.a^[k] n = 0) ↔ ∃ t, IsPrimePow (OeisA87207.a^[t] n)
+'OeisA87207.hits_zero_iff_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.target_iff_prime_power : OeisA87207.target ↔ ∀ (n : ℕ), 2 ≤ n → ∃ t, IsPrimePow (OeisA87207.a^[t] n)
+'OeisA87207.target_iff_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA87207.no_prime_visit {p e : ℕ} (hp : Nat.Prime p) (h5 : 5 ≤ p) (he : 2 ≤ e) :
+  (∀ (j : ℕ), 2 ^ j ≠ p ^ e) ∧ (∀ (t : ℕ), ¬Nat.Prime (OeisA87207.a^[t] (p ^ e))) ∧ OeisA87207.a^[3] (p ^ e) = 0
+'OeisA87207.no_prime_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.nonzero_iff (n : ℕ) : OeisA78729.a n ≠ 0 ↔ ∃ k, 0 < k ∧ Nat.Prime (OeisA78729.value n k)
+'OeisA78729.nonzero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.four : OeisA78729.a 4 = 0
+'OeisA78729.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.remaining_iff : OeisA78729.target ↔ ∀ (n : ℕ), 6 ≤ n → ∃ k, 0 < k ∧ Nat.Prime (OeisA78729.value n k)
+'OeisA78729.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.avoid_small_divisors (n : ℕ) (hn : 0 < n) (B T : ℕ) :
+  ∃ k, T < k ∧ ∀ (p : ℕ), 2 ≤ p → p ≤ B → ¬p ∣ OeisA78729.value n k
+'OeisA78729.avoid_small_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.eval_poly (n k : ℕ) : Polynomial.eval (↑k) (OeisA78729.poly n) = ↑(OeisA78729.value n k)
+'OeisA78729.eval_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.degree_poly (n : ℕ) (hn : 0 < n) : (OeisA78729.poly n).natDegree = n
+'OeisA78729.degree_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA78729.irreducible_poly (n : ℕ) (hn : 6 ≤ n) : Irreducible (OeisA78729.poly n)
+'OeisA78729.irreducible_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.rep_eq (k : ℕ) : 9 * OeisA4290.rep k + 1 = 10 ^ k
+'OeisA4290.rep_eq' depends on axioms: [propext]
+OeisA4290.rep_add (k t : ℕ) : OeisA4290.rep (k + t) = OeisA4290.rep k + 10 ^ k * OeisA4290.rep t
+'OeisA4290.rep_add' depends on axioms: [propext]
+OeisA4290.good_rep (k : ℕ) : OeisA4290.Good (OeisA4290.rep k)
+'OeisA4290.good_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.good_ofDigits {l : List ℕ} (h : ∀ d ∈ l, d = 0 ∨ d = 1) : OeisA4290.Good (Nat.ofDigits 10 l)
+'OeisA4290.good_ofDigits' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.good_le {k x : ℕ} (h : OeisA4290.Good x) (hx : x < 10 ^ k) : x ≤ OeisA4290.rep k
+'OeisA4290.good_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.block_mod (k : ℕ) : 10 ^ k ≡ 1 [MOD 10 ^ k - 1]
+'OeisA4290.block_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.blocks {k t m : ℕ} (hg : OeisA4290.Good m) (hm : m < 10 ^ (k * t)) :
+  ∃ s,
+    m ≡ s [MOD 10 ^ k - 1] ∧
+      s ≤ t * OeisA4290.rep k ∧ (s = 0 → m = 0) ∧ (s = t * OeisA4290.rep k → m = OeisA4290.rep (k * t))
+'OeisA4290.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.rep_mod (k t : ℕ) : OeisA4290.rep (k * t) ≡ t * OeisA4290.rep k [MOD 10 ^ k - 1]
+'OeisA4290.rep_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.a_zero : OeisA4290.a 0 = 0
+'OeisA4290.a_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.benchmark (k : ℕ) : OeisA4290.a (10 ^ k - 1) = OeisA4290.rep (9 * k)
+'OeisA4290.benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.checkBits_good {d x : ℕ} (h : OeisA4290.checkBits d x = true) : OeisA4290.Good x
+'OeisA4290.checkBits_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.below_of_check {d upper i : ℕ} {xs : List ℕ} (hc : OeisA4290.checkBlock d upper i xs = true) (n : ℕ)
+  (hlo : i ≤ n) (hhi : n < i + xs.length) : OeisA4290.a n < upper
+'OeisA4290.below_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA4290.strict_record_through_4 (k : ℕ) (hk : k ≤ 4) (n : ℕ) :
+  n < 10 ^ k - 1 → OeisA4290.a n < OeisA4290.a (10 ^ k - 1)
+'OeisA4290.strict_record_through_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA108129.has_prime_iff (n : ℕ) (hn : n ≠ 0) : OeisA108129.a n ≠ -1 ↔ ∃ m, m ≠ 0 ∧ Nat.Prime ((2 * n - 1) * 2 ^ m - 1)
+'OeisA108129.has_prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA108129.covered_progression (t m : ℕ) : ¬Nat.Prime ((509203 + 11184810 * t) * 2 ^ m - 1)
+'OeisA108129.covered_progression' depends on axioms: [propext, Quot.sound]
+OeisA108129.riesel_sequence_progression (t : ℕ) : OeisA108129.a (254602 + 5592405 * t) = -1
+'OeisA108129.riesel_sequence_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA108129.first_conjunct : OeisA108129.a 254602 = -1
+'OeisA108129.first_conjunct' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA108129.exact_remaining_obligation :
+  OeisA108129.target ↔ ∀ (n : ℕ), 1 ≤ n ∧ n < 254602 → ∃ m, m ≠ 0 ∧ Nat.Prime ((2 * n - 1) * 2 ^ m - 1)
+'OeisA108129.exact_remaining_obligation' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA108129.low_order_obstruction (k : ℕ) (hk : k ∈ OeisA108129.candidates) :
+  ∃ m, 0 < m ∧ ∀ (d : ℕ), 1 ≤ d → d ≤ 16384 → (k * 2 ^ m - 1).Coprime (2 ^ d - 1)
+'OeisA108129.low_order_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA108129.no_small_order_cover (k : ℕ) (hk : k ∈ OeisA108129.candidates) :
+  ¬∀ (m : ℕ), 0 < m → ∃ p d, 1 < p ∧ 1 ≤ d ∧ d ≤ 16384 ∧ p ∣ k * 2 ^ m - 1 ∧ p ∣ 2 ^ d - 1
+'OeisA108129.no_small_order_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA119563.avoids {n B q : ℕ} (hn : 2 ≤ n) (h : B.factorial ∣ n) (hq : Nat.Prime q) (hqB : q ≤ B) :
+  ¬q ∣ OeisA119563.a n
+'OeisA119563.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA119563.lift_factor {p n s : ℕ} (hp : Nat.Prime p) (h3 : p % 4 = 3) (hn : 0 < n) (hd : p ∣ OeisA119563.a n)
+  (hs₁ : p - 1 ∣ s) (hs₂ : (p / 2).totient ∣ s) : p ∣ OeisA119563.a (n + s)
+'OeisA119563.lift_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA119563.rough_composite_progression (B : ℕ) :
+  ∃ n d p,
+    0 < d ∧
+      Nat.Prime p ∧
+        B < p ∧
+          p % 4 = 3 ∧
+            ∀ (t : ℕ),
+              p ∣ OeisA119563.a (n + d * t) ∧
+                ¬Nat.Prime (OeisA119563.a (n + d * t)) ∧ B < (OeisA119563.a (n + d * t)).minFac
+'OeisA119563.rough_composite_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+OeisA119563.infinitely_many_rough_composites (B : ℕ) :
+  {n | ¬Nat.Prime (OeisA119563.a n) ∧ B < (OeisA119563.a n).minFac}.Infinite
+'OeisA119563.infinitely_many_rough_composites' depends on axioms: [propext, Classical.choice, Quot.sound]
+BatchCheck.firstIndex : BatchSpec.firstIndex
+'BatchCheck.firstIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+BatchCheck.corrected : BatchSpec.corrected
+'BatchCheck.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
