@@ -144,7 +144,8 @@ theorem cover_from_unit (y H : ℕ) (c : ℕ → ℕ) (hc : ∀ p ∈ y.primesLE
     have hBk := hgt k hk1 hunit
     let s := r + k - B
     have hsum : B + s = r + k := by unfold s; omega
-    refine Finset.mem_filter.mpr ⟨Finset.mem_Icc.mpr ⟨by omega, by omega⟩, ?_⟩
+    have hsI : s ∈ Finset.Icc 1 H := Finset.mem_Icc.mpr ⟨by omega, by omega⟩
+    refine Finset.mem_filter.mpr ⟨hsI, ?_⟩
     intro p hp hsp
     obtain ⟨hpy, hpprime⟩ := Nat.mem_primesLE.mp hp
     have hpQ : p ∣ Q := hpprime.dvd_primorial_iff.mpr hpy
