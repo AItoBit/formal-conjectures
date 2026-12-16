@@ -45,6 +45,9 @@ smooth test functions on $\mathbb{R}^d$ is the weak Neumann eigenvalue equation 
 - It fails for some bounded convex domains in high dimension [dDP24].
 - It holds for triangles [JM20, JM22], for convex planar domains with two axes of symmetry [JN00],
   and for lip domains [AB04].
+- On smooth bounded simply connected planar domains, OpenAI [OAI26] proves that every
+  eigenfunction for $\mu_2(\Omega)$ has no interior critical point, including when the eigenvalue
+  is multiple. The smoothness assumption excludes polygons.
 - A recent preprint [Li26, Theorem 1.1] claims that on every bounded simply connected planar
   Hölder domain, a class that contains the bounded convex planar domains, no eigenfunction for
   $\mu_2(\Omega)$ has an interior critical point, even when $\mu_2(\Omega)$ is multiple. This would
@@ -70,6 +73,9 @@ smooth test functions on $\mathbb{R}^d$ is the weak Neumann eigenvalue equation 
   Ann. of Math. 195 (2022).
 * [dDP24] J. de Dios Pont, *Convex sets can have interior hot spots*,
   [arXiv:2412.06344](https://arxiv.org/abs/2412.06344) (2024).
+* [OAI26] OpenAI, *Strict hot spots and absence of interior critical points on smooth simply
+  connected planar domains*,
+  [paper and Lean scope](https://github.com/openai/math/blob/main/lean/docs/369.md) (2026).
 * [Li26] Y. Li, *Strict hot spots and absence of interior critical points on simply connected
   planar Hölder domains*, [arXiv:2611.29324](https://arxiv.org/abs/2611.29324) (2026).
 -/
