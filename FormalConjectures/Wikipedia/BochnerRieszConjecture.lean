@@ -25,14 +25,17 @@ public import FormalConjecturesUtil
 Given $\delta\in\mathbb{R}$, the Bochner-Riesz Mean is defined as
 $B_\delta f(x) = \int_{\mathbb{R}^n} e^{2\pi i x\cdot\xi} (1 - |\xi|^2)_+^\delta
 \widehat{f}(\xi)d\xi$ for a Schwartz function $f: {\mathbb{R}^n} \to \mathbb{C}$.
-The Bochner-Riesz conjecture states that this
-extends to a bounded operator in $L^p({\mathbb{R}^n})$ for $1<p<\infty$ if and only if
-$\delta > \max\{0, n|1/2 - 1/p|- 1/2\}$.
-It is known that $\delta > \max\{0, n|1/2 - 1/p|- 1/2\}$ implies $L^p$-boundedness, so only
-the other direction is stated in here. Since the Schwartz space is dense in $L^p({\mathbb{R}^n})$
-for $1<p<\infty$, then it suffices to prove that it is bounded operator for such functions.
-The cases $n=1$, $n=2$ have already been solved, and [OpenAI](https://github.com/openai/math/tree/main/preprints/Bochner-Riesz-Multipliers-in-Three-Dimensions-September-24-2026)
-claims to have solved case $n=3$.
+The statements below ask for the sufficient direction in the strict range
+$\delta > \max\{0, n|1/2 - 1/p|- 1/2\}$, with $1 < p < \infty$.
+An estimate on Schwartz functions gives a bounded extension to $L^p$ by density.
+At $p=2$, Plancherel also gives boundedness for $\delta=0$, outside this strict range.
+
+OpenAI reports the three-dimensional estimate in
+[family 078](https://github.com/openai/math/blob/main/lean/docs/078.md)
+and bounds uniform in the radius in all dimensions $n \ge 2$ in
+[family 079](https://github.com/openai/math/blob/main/lean/docs/079.md).
+In the angular-frequency convention of family 079, radius $2\pi$ corresponds to
+radius one in the Fourier convention below.
 
 *Reference:* [source](https://en.wikipedia.org/wiki/Bochner%E2%80%93Riesz_mean)
 -/
