@@ -37,11 +37,19 @@ yields unconditionally that consecutive [AE44] colossally abundant integers have
 squarefree-semiprime ratio, and that at most four integers $n > 1$ share any maximizer exponent
 $\varepsilon > 0$ (studied further by Erdős and Nicolas [EN75]).
 
+OpenAI [OAI26] reports a proof of the four exponentials conjecture. For irrational $x$, the
+pairs $(1,x)$ and $(\log p,\log q)$ are each linearly independent over $\mathbb{Q}$. The latter
+follows by unique factorization. The four exponentials would be $p,q,p^x,q^x$, which cannot
+all be rational by [OAI26]. For rational $x=a/b$ with $b>0$, applying the $p$-adic valuation
+to $(p^x)^b=p^a$ gives $x=v_p(p^x)\in\mathbb{Z}$ whenever $p^x$ is rational.
+
 *References:*
 - [Wikipedia](https://en.wikipedia.org/wiki/Colossally_abundant_number)
 - [AE44] L. Alaoglu and P. Erdős (1944), Trans. Amer. Math. Soc. **56**, 448–469.
 - [La66] S. Lang (1966), *Introduction to Transcendental Numbers*, Addison-Wesley, Reading, Mass.
 - [Ra68] K. Ramachandra (1968), Acta Arith. **14**, 65–72, 73–88.
+- [OAI26] OpenAI, *Schanuel’s conjecture* (2026), four exponentials consequence.
+  [Scope and sources](https://github.com/openai/math/blob/main/lean/docs/382.md)
 - [EN75] P. Erdős and J.-L. Nicolas (1975), Bull. Soc. Math. France **103**, 65–90.
 -/
 
