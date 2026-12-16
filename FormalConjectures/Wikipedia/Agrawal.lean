@@ -30,7 +30,8 @@ $(X-1)^n \equiv X^n-1 \pmod{n, X^r-1}$ holds, then $n$ is either prime or $n^2 \
 *References:*
 - [Wikipedia](https://en.wikipedia.org/wiki/Agrawal%27s_conjecture)
 - [AIM Math](https://aimath.org/WWN/primesinp/articles/html/50a/)
-- [Paper](https://eprint.iacr.org/2009/008.pdf)
+- Roman Popovych, [A note on Agrawal conjecture](https://eprint.iacr.org/2009/008.pdf#page=7),
+  IACR ePrint 2009/008, §5.
 -/
 
 @[expose] public section
@@ -45,8 +46,7 @@ namespace AgrawalConjecture
 Does the congruence $(X-1)^n \equiv X^n - 1 \pmod{n, X^r-1}$ imply
 $n$ is prime (with a specific exception for $n^2 \equiv 1 \pmod{r}$)?
 
-While the "if" direction is a known theorem, the "only if" direction
-remains a conjecture.
+For prime $n$, the polynomial congruence follows from the Frobenius identity.
 -/
 @[category research open, question, AMS 11]
 theorem agrawal_conjecture :
@@ -60,10 +60,12 @@ theorem agrawal_conjecture :
 
 /--
 **Roman B. Popovych Conjecture.**
-A stronger version of Agrawal's conjecture, which also considers the congruence
-$(X+2)^n \equiv X^n + 2 \pmod{n, X^r-1}$.
-If both congruences hold, then $n$ is either prime or $n^2 \equiv 1 \pmod{r}$.
-This variant was proposed by Roman B. Popovych in 2018.
+If $n > 1$ and $r > 0$ are coprime and both $(X-1)^n \equiv X^n-1$ and
+$(X+2)^n \equiv X^n+2$ hold modulo $(n,X^r-1)$, must $n$ be prime or
+$n^2 \equiv 1 \pmod r$?
+
+[Popovych, §5](https://eprint.iacr.org/2009/008.pdf#page=7) assumes that $r$ is prime.
+The statement here also allows composite $r$.
 -/
 @[category research open, AMS 11]
 theorem agrawal_conjecture.variants.popovych :
