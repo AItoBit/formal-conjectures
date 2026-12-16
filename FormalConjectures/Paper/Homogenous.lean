@@ -146,6 +146,11 @@ instance SecondCountableTopology.toMonolithicSpace (X : Type*) [TopologicalSpace
 Is it true that every nonempty monolithic compact hausdorff space contains a point with a
 first countable neighborhood basis?
 
+A counterexample using downward closed chains in a tree is recorded by
+[@shakayami](https://github.com/lefttosolve2/open-math-agents/pull/135009) with Claude Code.
+See also [Kalenda, Proposition 5.23](https://arxiv.org/abs/1805.11901) for monolithicity of trees
+with the coarse wedge topology.
+
 Note: `Nonempty X` is required since the conclusion asserts the existence of a point.
 -/
 @[category research open, question, AMS 54]
