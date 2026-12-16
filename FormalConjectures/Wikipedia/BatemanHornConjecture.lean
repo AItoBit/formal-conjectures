@@ -48,13 +48,14 @@ primes $p < N$:
 $$\prod_{p < N} (1 - \frac{1}{p})^{-|S|} (1 - \frac{\omega_p(S)}{p})$$
 where $\omega_p(S)$ is the number of residue classes mod $p$ where at least one polynomial in $S$
 vanishes. The Bateman-Horn constant is the limit of these partial products as $N \to \infty$;
-the product is only conditionally convergent, so the order of the factors matters.
+the product need not converge absolutely, so we take primes in increasing order.
 -/
 noncomputable def BatemanHornPartialProduct (polys : Finset ℤ[X]) (N : ℕ) : ℝ :=
   ∏ p ∈ Nat.primesBelow N,
     (1 - (1 : ℝ) / p) ^ (-polys.card : ℤ) * (1 - (OmegaP polys p : ℝ) / p)
 
-/-- `CountSimultaneousPrimes S x` counts the number of `n ≤ x` at which all polynomials in `S` attain a prime value. -/
+/-- `CountSimultaneousPrimes S x` counts natural numbers `n ≤ x` for nonnegative `x`,
+including zero, at which all polynomial values in `S` have prime absolute value. -/
 noncomputable def CountSimultaneousPrimes (polys : Finset ℤ[X]) (x : ℝ) : ℕ :=
   Finset.card (Finset.filter
     (fun n : ℕ => ∀ f ∈ polys, (f.eval ↑n).natAbs.Prime)
@@ -71,8 +72,12 @@ where $D = \prod_i \deg(f_i)$ and $C$ is the Bateman-Horn constant given by the 
 infinite product:
 $$C = \prod_{p\in\mathbb{P}} (1 - 1/p)^{-k} (1 - \omega_p/p)$$
 Here $\omega_p$ is the number of residue classes modulo $p$ for which at least one polynomial
-vanishes. The product is only conditionally convergent: it is the limit as $N \to \infty$ of the
-partial products over the primes $p < N$.
+vanishes. The product need not converge absolutely. We take the limit as $N \to \infty$ of the
+partial products over the primes $p < N$. For example, for the single polynomial $X$,
+every local factor is one.
+
+The Lean count includes zero and uses absolute values. This changes the count by at most
+a bounded amount because every polynomial is eventually positive.
 
 The Schinzel condition ensures that for each prime $p$, there exists some integer $n$
 such that $p$ does not divide the product $f_1(n) f_2(n) \dotsb f_k(n)$, which guarantees the
