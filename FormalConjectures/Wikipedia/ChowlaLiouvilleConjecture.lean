@@ -29,8 +29,10 @@ correlation conjecture formalized here: for every $k \ge 1$ and any injective tu
 shifts $h_1, \dots, h_k$, the Cesàro average $\frac{1}{N} \sum_{n=1}^N \prod_{i=1}^k \lambda(n +
 h_i)$ tends to $0$ as $N \to \infty$. Wikipedia's *Nilsequence* article mentions Chowla's conjecture
 qualitatively via its nilsequence equivalence without giving the correlation formula; the statements
-below follow [Ch65], Matomäki–Radziwiłł–Tao [MRT15], and Tao [Ta16]. Unweighted $k$-point
-correlations remain open for every $k \ge 2$.
+below follow [Ch65], Matomäki–Radziwiłł–Tao [MRT15], and Tao [Ta16]. OpenAI [OAI26] proves ordinary
+two-point cancellation for fixed nonproportional affine forms. Taking the two slopes equal
+to one and the intercepts distinct gives the case $k=2$. The full statement quantifies over
+all positive $k$.
 
 *References:*
 - [Ch65] S. Chowla, *The Riemann Hypothesis and Hilbert's Tenth Problem*, Gordon and Breach,
@@ -39,6 +41,8 @@ correlations remain open for every $k \ge 2$.
   Algebra & Number Theory **9** (2015), no. 9, 2167–2196.
 - [Ta16] T. Tao, *The logarithmically averaged Chowla and Elliott conjectures for two-point
   correlations*, Forum Math. Pi **4** (2016), e8, 1–36.
+- [OAI26] OpenAI, *Ordinary two-point correlations of multiplicative functions* (2026).
+  [Result and Lean formalization](https://github.com/openai/math/blob/main/lean/docs/007.md)
 - [La09] E. Landau, *Handbuch der Lehre von der Verteilung der Primzahlen*, Vol. 2, Teubner,
   Leipzig, 1909, §157.
 - [Wikipedia: Nilsequence](https://en.wikipedia.org/wiki/Nilsequence#Equivalent_form_for_averaged_Chowla_and_Sarnak_conjectures)
