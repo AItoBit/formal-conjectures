@@ -28,9 +28,10 @@ There are several related (weaker) results toward the conjecture. Kolberg showed
 each parity infinitely often. Subbarao conjectured that every arithmetic progression `r (mod t)`
 contains infinitely many `n` with `p(n)` even and infinitely many `n` with `p(n)` odd; the even
 case was proved by Ono and the odd case by Radu. Quantitative lower bounds for the number of
-`n ≤ X` with `p(n)` even (resp. odd) have also been studied. The best known bounds are
+`n ≤ X` with `p(n)` even (resp. odd) have also been studied. Earlier bounds include
 `≫ √X log log X` for even values (Bellaïche–Nicolas) and `≫ √X` for odd values (Zheng, in an
-appendix to Ono–Swaminathan). Ono–Swaminathan also proved that both parities occur infinitely often
+appendix to Ono–Swaminathan). Wang reports a lower bound of `≫ X^(3/4) / (log X log log X)`
+for each parity. Ono–Swaminathan also proved that both parities occur infinitely often
 along the quadratic progressions `(D m² + 1) / 24`, and Ono conjectured the same for every nonconstant
 integer-valued polynomial that is eventually positive.
 
@@ -54,6 +55,8 @@ integer-valued polynomial that is eventually positive.
   J. Bellaïche, B. Green, K. Soundararajan, Res. Math. Sci. 5 (2018), Paper No. 6.
 * [Parity of the partition function in quadratic progressions](https://arxiv.org/abs/2509.09553)
   (with an appendix by Q.-Y. Zheng), K. Ono, A. Swaminathan, arXiv:2509.09553.
+* New lower bounds for even and odd values of the partition function, L. Wang,
+  [arXiv:2611.10899](https://arxiv.org/abs/2611.10899).
 * [Cox] D. A. Cox, Primes of the Form $x^2 + ny^2$, 2nd ed., Wiley, 2013.
 -/
 
