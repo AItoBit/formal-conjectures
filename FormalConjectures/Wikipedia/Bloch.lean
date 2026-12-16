@@ -215,7 +215,7 @@ theorem landauConstant_lower_bound : 0.5 + 10 ^ (-335 : ℤ) ≤ landauConstant 
   sorry
 
 /-- It is proved in [Ra43] that the Landau constant is bounded above by
-$\frac{1}{\sqrt{1 + \sqrt{3}}}\frac{\Gamma(1/3) \Gamma(5/6)}{\Gamma(1/6)}$. -/
+$\frac{\Gamma(1/3) \Gamma(5/6)}{\Gamma(1/6)}$. -/
 @[category research solved, AMS 30]
 theorem landauConstant_upper_bound :
     landauConstant ≤ Real.Gamma (1 / 3) * Real.Gamma (5 / 6) / Real.Gamma (1 / 6) := by
