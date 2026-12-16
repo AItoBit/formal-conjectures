@@ -31,7 +31,7 @@ An estimate on Schwartz functions gives a bounded extension to $L^p$ by density.
 At $p=2$, Plancherel also gives boundedness for $\delta=0$, outside this strict range.
 
 OpenAI reports the three-dimensional estimate in
-[family 078](https://github.com/openai/math/blob/main/lean/docs/078.md)
+[family 078](https://github.com/openai/math/tree/main/preprints/Bochner-Riesz-Multipliers-in-Three-Dimensions-September-24-2026)
 and bounds uniform in the radius in all dimensions $n \ge 2$ in
 [family 079](https://github.com/openai/math/blob/main/lean/docs/079.md).
 In the angular-frequency convention of family 079, radius $2\pi$ corresponds to
