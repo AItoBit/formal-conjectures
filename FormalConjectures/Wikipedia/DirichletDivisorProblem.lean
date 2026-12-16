@@ -28,8 +28,9 @@ where $\gamma$ is the Euler–Mascheroni constant. The **Dirichlet divisor probl
 infimum $\theta$ of exponents with $\Delta(x) = O(x^{\theta})$. It is conjectured that
 $\theta = 1/4$, i.e. $\Delta(x) = O(x^{1/4 + \varepsilon})$ for every $\varepsilon > 0$. Hardy
 showed $\theta \ge 1/4$, so the conjecture would be sharp. Huxley's bound
-$\theta \le 131/416 \approx 0.3149$ [Hu03] is now historical: the best known upper bound is
-$\theta \le 0.314483\ldots$, due to Li and Yang [LY23]. The problem remains open.
+$\theta \le 131/416 \approx 0.3149$ [Hu03] was improved by Li and Yang [LY23] to
+$\theta \le 0.314483\ldots$. A recent preprint by Hu [Hu26] reports
+$\theta \le 295/949 \approx 0.310854$. The conjectured exponent $1/4$ remains open.
 
 *References:*
 - [Wikipedia: Divisor summatory function](https://en.wikipedia.org/wiki/Divisor_summatory_function)
@@ -41,6 +42,9 @@ $\theta \le 0.314483\ldots$, due to Li and Yang [LY23]. The problem remains open
   (2003), 591-609.
 - [LY23] X. Li, X. Yang, *An improvement on Gauss's circle problem and Dirichlet's divisor
   problem*, [arXiv:2308.14859](https://arxiv.org/abs/2308.14859) (2023), Theorem 1.2.
+- [Hu26] X. Hu, *Power Improvements: Maxima of Sine Sums, the Circle and Divisor Problems,
+  and Point-to-Point Geodesic Counting on Translation Surfaces*,
+  [arXiv:2612.02554v2](https://arxiv.org/abs/2612.02554v2) (2026), Theorem II.1.2.
 -/
 
 @[expose] public section
