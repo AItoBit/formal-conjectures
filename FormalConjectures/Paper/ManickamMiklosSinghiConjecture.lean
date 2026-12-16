@@ -21,6 +21,10 @@ public import FormalConjecturesUtil
 /-!
 # The Manickam–Miklós–Singhi conjecture (1988)
 
+Three preprints claim the full bound for $n \ge 4k$ and nonnegative total weight
+[FC26, Theorem 1.1], [IKT26, Theorem 4] and [WL26, Theorem 1.1].
+This includes the zero-sum formulation below.
+
 *References:*
 * [MM88] Manickam, N. and Miklós, D. (1988). "On the number of nonnegative partial sums of a
   nonnegative sum." *Colloq. Math. Soc. János Bolyai* 52, pp. 385--392.
@@ -31,6 +35,12 @@ public import FormalConjecturesUtil
   [arXiv:1309.2212](https://arxiv.org/abs/1309.2212)
 * [Po15] Pokrovskiy, A. (2015). "A linear bound on the Manickam–Miklós–Singhi conjecture."
   *J. Combin. Theory Ser. A* 133, pp. 280--306. [arXiv:1308.2176](https://arxiv.org/abs/1308.2176)
+* [FC26] L. Fan and Y. Chen, *A proof of the Manickam–Miklós–Singhi conjecture*,
+  [arXiv:2611.41040](https://arxiv.org/abs/2611.41040) (2026).
+* [IKT26] E. Iarovikova, A. Kupavskii and A. Tian, *Proof of the MMS conjecture*,
+  [arXiv:2612.08455](https://arxiv.org/abs/2612.08455) (2026).
+* [WL26] J. Wen and B. Lv, *Counting nonnegative $k$-sums: The Manickam–Miklós–Singhi conjecture
+  and beyond*, [arXiv:2612.12625](https://arxiv.org/abs/2612.12625) (2026).
 -/
 
 @[expose] public section
