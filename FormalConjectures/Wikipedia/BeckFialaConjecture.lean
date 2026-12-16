@@ -31,14 +31,17 @@ has discrepancy at most $2t - 1$. The Beck–Fiala conjecture asserts that the t
 much stronger: the discrepancy of a degree-$t$ system is $O(\sqrt{t})$, with a constant
 independent of $n$, $m$ and $t$.
 
-Despite considerable attention the bound $2t - 1$ has been improved only slightly:
-Bukh (2016) proved a bound of the form $2t - \log^* t$ (where $\log^*$ is the iterated
-logarithm), and Banaszczyk's vector balancing theorem yields $O(\sqrt{t \log n})$.
-The Komlós conjecture (see `KomlosConjecture.lean`) would imply the Beck–Fiala
-conjecture, since scaling the incidence vectors of a degree-$t$ system by $1/\sqrt{t}$
-produces vectors of Euclidean norm at most $1$.
+Bukh (2016) improved the linear bound to $2t - \log^* t$, where $\log^*$ is the
+iterated logarithm. Banaszczyk's vector balancing theorem gives $O(\sqrt{t \log n})$.
+
+Guo, Fang and Lu [GFL26, Corollary 1.2] give a bound of $3\sqrt{2\pi t}$ for $t \ge 1$.
+For each element, divide its incidence vector by $\sqrt{t}$. The resulting vectors have
+Euclidean norm at most one, so the Komlós bound in [GFL26, Theorem 1.1] applies.
+See also `KomlosConjecture.lean`. When $t = 0$, every set is empty.
 
 *References:*
+- [GFL26] S. Guo, E. X. Fang and J. Lu,
+  [*Vector Balancing via Directional Total Variation*](https://arxiv.org/abs/2609.11189)
 - [Wikipedia](https://en.wikipedia.org/wiki/Beck%E2%80%93Fiala_theorem)
 - [J. Beck and T. Fiala, *"Integer-making" theorems*,
   Discrete Applied Mathematics **3** (1981), 1–8](https://doi.org/10.1016/0166-218X(81)90022-6)
