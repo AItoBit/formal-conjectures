@@ -1,0 +1,23 @@
+name: Check Goldbach
+on: push
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/download/v1.4.2/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake exe cache get
+      - run: lake --wfail build FormalConjectures.Wikipedia.GoldbachConjecture
+      - run: |
+          cat > Audit.lean <<'EOF'
+          import FormalConjectures.Wikipedia.GoldbachConjecture
+          #print axioms TernaryGoldbachConjecture.ternaryGoldbach_of_goldbach
+          #print axioms TernaryGoldbachConjecture.atMostThreePrimes_of_ternaryGoldbach
+          EOF
+          lake env lean Audit.lean | tee report.txt
+          ! grep -E 'sorryAx|trustCompiler|ofReduceBool' report.txt
