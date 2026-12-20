@@ -22,6 +22,8 @@ public import FormalConjecturesUtil
 
 *References:*
 - [Wikipedia](https://en.wikipedia.org/wiki/Jacobson's_conjecture)
+- [FB26] Jason Fang and Jason Bell, *A counterexample to Jacobson's conjecture* (2026).
+  https://arxiv.org/abs/2612.17947
 - [He1965]: Herstein, I. N. (1965), "A counterexample in Noetherian rings",
   Proceedings of the National Academy of Sciences of the United States of America, 54 (4): 1036–1037
   https://pmc.ncbi.nlm.nih.gov/articles/PMC219788/
@@ -46,10 +48,13 @@ def JacobsonConjectureFor (R : Type u) [Ring R] : Prop :=
 
 /-- The Jacobson conjecture (in its modern form):
 In a (noncommutative) ring which is left and right Noetherian,
-the intersection of the powers of the Jacobson ideal is trivial -/
-@[category research open, question, AMS 16]
+the intersection of the powers of the Jacobson ideal is trivial.
+
+Fang and Bell [FB26, Theorem 1.1] give a counterexample over the complex numbers.
+Their triangular algebra is Noetherian on both sides, unlike the one-sided example below. -/
+@[category research solved, question, AMS 16]
 theorem jacobson_conjecture :
-    ∀ (R : Type) [Ring R] [IsNoetherianRing R] [IsRightNoetherianRing R],
+    ¬ ∀ (R : Type) [Ring R] [IsNoetherianRing R] [IsRightNoetherianRing R],
       JacobsonConjectureFor R := by
   sorry
 
