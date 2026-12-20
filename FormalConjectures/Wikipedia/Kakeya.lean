@@ -20,7 +20,11 @@ public import FormalConjecturesUtil
 /-!
 # Kakeya problem
 
-*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Kakeya_set)
+*References:*
+- [OAI26] OpenAI, *Local smoothing for the Euclidean wave equation* (2026),
+  Corollary on the Hausdorff dimension of Kakeya sets.
+  https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/MeasureTheory/Kakeya/Main.lean#L16-L18
+- [Wikipedia](https://en.wikipedia.org/wiki/Kakeya_set)
 -/
 
 @[expose] public section
@@ -57,8 +61,12 @@ Hausdorff dimension `n`.
 def KakeyaSetConjectureDim (n : ℕ) : Prop :=
   ∀ S : Set (ℝ^n), IsKakeya S → dimH S = n
 
-/-- The Kakeya set conjecture: Kakeya sets in $\mathbb{R}^n$ have Hausdorff dimension $n$. -/
-@[category research open, AMS 42]
+/-- The Kakeya set conjecture: Kakeya sets in $\mathbb{R}^n$ have Hausdorff dimension $n$.
+
+For $n ≥ 2$ this follows from [OAI26], which uses unit segments centered at their midpoints.
+Translate the parameter by $1/2$ to recover the same segment. See also the dimension-one
+argument below. -/
+@[category research solved, AMS 42]
 theorem kakeya_set_conjecture (n : ℕ) (hn : n > 0) :
     KakeyaSetConjectureDim n := by
   sorry
