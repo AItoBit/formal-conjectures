@@ -87,6 +87,44 @@ theorem HasMeromorphicContinuation.unique {L L' : ℂ → ℂ}
     (hL.1.sub hL'.1).exists_meromorphicOrderAt_ne_top_iff_forall.1 ⟨x, hx⟩ 2 h2
   exact (meromorphicOrderAt_eq_top_iff.1 key).mono fun s hs ↦ sub_eq_zero.1 hs
 
+/-- Two meromorphic continuations have the same order at every point, even where the
+values assigned to them differ. -/
+@[category API, AMS 11 14]
+theorem HasMeromorphicContinuation.order_eq {L M : ℂ → ℂ} (hL : HasMeromorphicContinuation E L)
+    (hM : HasMeromorphicContinuation E M) (z : ℂ) :
+    meromorphicOrderAt L z = meromorphicOrderAt M z :=
+  meromorphicOrderAt_congr (hL.unique hM z)
+
+/-- A meromorphic continuation gives an analytic continuation exactly when it is analytic
+on the initial half-plane and has no poles. Normalization repairs removable singularities
+outside the half-plane without changing the prescribed values inside. -/
+@[category API, AMS 11 14]
+theorem HasMeromorphicContinuation.exists_analytic_iff {L : ℂ → ℂ} (hL : HasMeromorphicContinuation E L) :
+    (∃ F, HasAnalyticContinuation E F) ↔
+      (∀ z : ℂ, 3 / 2 < z.re → AnalyticAt ℂ L z) ∧
+      (∀ z : ℂ, 0 ≤ meromorphicOrderAt L z) := by
+  constructor
+  · rintro ⟨F, hF⟩
+    constructor
+    · intro z hz
+      apply (hF.1 z).congr
+      exact Filter.eventually_of_mem ((Complex.isOpen_re_gt (3 / 2)).mem_nhds hz)
+        fun s hs => (hF.2 s hs).trans (hL.2 s hs).symm
+    · intro z
+      rw [hL.order_eq hF.hasMeromorphicContinuation z]
+      exact (hF.1 z).meromorphicOrderAt_nonneg
+  · rintro ⟨hr, ho⟩
+    have hm : MeromorphicOn L Set.univ := fun z _ => hL.1 z
+    refine ⟨toMeromorphicNFOn L Set.univ, ?_, ?_⟩
+    · intro z
+      have ha := (hL.1 z).meromorphicOrderAt_nonneg_iff_analyticAt_toMeromorphicNFAt.mp (ho z)
+      exact ha.congr (toMeromorphicNFOn_eq_toMeromorphicNFAt_on_nhds hm
+        (Set.mem_univ z)).symm
+    · intro z hz
+      rw [toMeromorphicNFOn_eq_toMeromorphicNFAt hm (Set.mem_univ z),
+        toMeromorphicNFAt_eq_self.mpr (hr z hz).meromorphicNFAt]
+      exact hL.2 z hz
+
 /-- The $L$-series of an elliptic curve over a number field has a meromorphic continuation to
 $\mathbb{C}$. This is the **Hasse--Weil conjecture** in the form stated in [Wikipedia], and a weak
 form of [Gross2011], Conjecture 2.7. It is also what the Birch and Swinnerton-Dyer conjecture rests
