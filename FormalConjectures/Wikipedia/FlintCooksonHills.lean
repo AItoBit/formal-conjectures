@@ -60,8 +60,14 @@ theorem flint_hills_series_converges_of_natCast
 
 /--
 The Cookson Hills series summing $sec(n)^2 / n^3$ from $n=1$ to $\infty$ converges.
+
+This follows from the Flint Hills result of [OAI26] by the
+[double-angle argument](https://math.stackexchange.com/questions/5151474) of vengy.
+For positive integers $m$, irrationality of $\pi$ gives $\sin(2m) \ne 0$, and
+$\sec^2(m) + \csc^2(m) = 4\csc^2(2m)$. After division by $m^3$, the right side is
+$32$ times the Flint Hills term at $2m$.
 -/
-@[category research open, question, AMS 40]
+@[category research solved, question, AMS 40]
 theorem cookson_hills_series_converges :
     Summable (fun n : ℕ =>
       1 / ((((n + 1) : ℝ)^3) * (Real.cos (n + 1)^2))) := by
