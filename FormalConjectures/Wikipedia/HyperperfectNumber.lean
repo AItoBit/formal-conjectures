@@ -128,4 +128,49 @@ theorem infinitely_many_hyperperfect_numbers :
     {n : ℕ | ∃ k ≥ 2, IsHyperperfect k n}.Infinite := by
   sorry
 
+/-- The parameter of a hyperperfect number is smaller than the number itself. -/
+@[category API, AMS 11]
+theorem IsHyperperfect.parameter_lt {k n : ℕ} (h : IsHyperperfect k n) : k < n := by
+  obtain ⟨_, hn, he⟩ := h
+  set t := (∑ d ∈ n.properDivisors, d) - 1
+  have ht : 0 < t := by
+    by_contra! h0
+    rw [show t = 0 by omega, Nat.mul_zero] at he
+    omega
+  have hle : k ≤ k * t := by
+    simpa using Nat.mul_le_mul_left k (show 1 ≤ t from ht)
+  omega
+
+/-- Unbounded hyperperfect parameters suffice for infinitely many non-perfect examples. -/
+@[category API, AMS 11]
+theorem infinitely_many_of_unbounded
+    (h : ∀ B : ℕ, ∃ k n, B < k ∧ IsHyperperfect k n) :
+    {n : ℕ | ∃ k ≥ 2, IsHyperperfect k n}.Infinite := by
+  intro hf
+  obtain ⟨B, hB⟩ := hf.bddAbove
+  obtain ⟨k, n, hk, hn⟩ := h (B + 1)
+  have hu : n ≤ B := hB (show n ∈ {m : ℕ | ∃ j ≥ 2, IsHyperperfect j m}
+    from ⟨k, by omega, hn⟩)
+  have hl := hn.parameter_lt
+  omega
+
+/-- The existence statement of Minoli and Bear implies infinitude. -/
+@[category test, AMS 11]
+theorem infinitely_many_of_minoli_bear (h : ∀ k ≥ 1, ∃ n, IsHyperperfect k n) :
+    {n : ℕ | ∃ k ≥ 2, IsHyperperfect k n}.Infinite := by
+  apply infinitely_many_of_unbounded
+  intro B
+  obtain ⟨n, hn⟩ := h (B + 1) (by omega)
+  exact ⟨B + 1, n, by omega, hn⟩
+
+/-- The odd-parameter conjecture and universal existence cannot both hold, by $k=5$. -/
+@[category test, AMS 11]
+theorem not_minoli_bear_of_mccranie
+    (hm : ∀ {k n : ℕ}, Odd k → 1 < k → IsHyperperfect k n →
+      ((3 * k + 1) / 2).Prime ∧ (3 * k + 4).Prime ∧ n = ((3 * k + 1) / 2) ^ 2 * (3 * k + 4)) :
+    ¬ (∀ k ≥ 1, ∃ n, IsHyperperfect k n) := by
+  intro hb
+  obtain ⟨n, hn⟩ := hb 5 (by decide)
+  exact (by decide : ¬ Nat.Prime 8) (hm (k := 5) (by decide) (by decide) hn).1
+
 end HyperperfectNumber
