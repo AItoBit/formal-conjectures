@@ -25,15 +25,16 @@ on the complex affine space $\mathbb{A}^n$ is linear in some algebraic coordinat
 $\mathbb{A}^n$. Here a linear action is one of the form
 $t \cdot (x_1, \ldots, x_n) = (t^{a_1} x_1, \ldots, t^{a_n} x_n)$ with $a_i \in \mathbb{Z}$.
 
-The conjecture is known for $n \le 3$ and open for $n \ge 4$. The case $n = 2$ is due to
+The conjecture is known for $n \le 3$ and false for $n \ge 5$ by [OAI26]. The case $n = 2$ is due to
 Gutwirth [Gu62]. The case $n = 3$ is due to Koras and Russell, and Kaliman and Makar-Limanov
 [KKMR97]. Every connected reductive group other than a torus has an algebraic action on some
 affine space that is not linearizable (Schwarz, Knop; see [LP24]).
 
 *References:*
 - [Wikipedia: Koras–Russell cubic threefold](https://en.wikipedia.org/wiki/Koras%E2%80%93Russell_cubic_threefold)
-- [MathOverflow answer](https://mathoverflow.net/a/80448), which states the conjecture and that
-  it is open for $n > 3$.
+- [MathOverflow answer](https://mathoverflow.net/a/80448), for the historical formulation.
+- [OAI26] OpenAI, *An explicit failure of complex affine-space cancellation* (2026), Theorem 1.1.
+  [Result 047](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/047.md)
 - [Gu62] A. Gutwirth, *The action of an algebraic torus on the affine plane*, Trans. Amer. Math.
   Soc. 105 (1962), 407–414.
 - [KKMR97] S. Kaliman, M. Koras, L. Makar-Limanov and P. Russell, *$\mathbb{C}^*$-actions on
@@ -67,11 +68,14 @@ def LinearizationProp (n : ℕ) : Prop :=
 **Linearization conjecture.** Every algebraic action of $\mathbb{C}^*$ on $\mathbb{C}^n$ is
 linear in some coordinates of $\mathbb{C}^n$.
 
-The statement uses the graded form `LinearizationProp`. It is known for $n \le 3$ and open for
-$n \ge 4$.
+The universal statement fails in dimension five. By [OAI26, Theorem 1.1] there is a complex
+affine fourfold $X$ not isomorphic to $\mathbb A^4$ whose cylinder is $\mathbb A^5$.
+For any $n \ge 5$, scale the second factor of $X \times \mathbb A^{n-4}$, fixing the first.
+The fixed locus is $X$. A diagonal action would have a coordinate subspace as its fixed locus,
+a contradiction. This argument leaves dimension four undecided.
 -/
-@[category research open, AMS 14]
-theorem linearization_conjecture : ∀ n : ℕ, LinearizationProp n := by
+@[category research solved, AMS 14]
+theorem linearization_conjecture : ¬ (∀ n : ℕ, LinearizationProp n) := by
   sorry
 
 /-- The linearization conjecture holds for $n = 2$ [Gu62]. -/
