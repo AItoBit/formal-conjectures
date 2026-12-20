@@ -36,6 +36,9 @@ upper subgroup interval $[H, \top]$.
 - [PP80] P. P. Pálfy and P. Pudlák, *Congruence lattices of finite algebras and intervals in
   subgroup lattices of finite groups*, Algebra Universalis **11** (1980), no. 1, 22–27,
   [DOI 10.1007/BF02483080](https://doi.org/10.1007/BF02483080).
+- [OAI26] OpenAI, [A negative solution to the finite lattice representation problem](
+  https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/A-Negative-Solution-to-the-Finite-Lattice-Representation-Problem-September-24-2026/paper.pdf),
+  Theorem 1.2 (2026).
 -/
 
 @[expose] public section
@@ -158,7 +161,8 @@ theorem isSubgroupLatticeInterval_iff_exists_Icc_top (L : Type*) [Lattice L] :
 /-- **Finite lattice representation problem** (Pálfy–Pudlák subgroup-interval form [PP80]). Is
 every finite nonempty lattice $L$ order-isomorphic to `Set.Icc H K` inside $\operatorname{Sub}(G)$
 for some finite group $G$? Lean's `Lattice` typeclass permits an empty carrier, so `[Nonempty L]`
-is included to match standard mathematical lattices. -/
+is included to match standard mathematical lattices. Theorem 1.2 of [OAI26] reports a negative
+answer via the upper-interval equivalence above. -/
 @[category research open, question, AMS 6 20]
 theorem finite_lattice_representation_problem :
     ∀ (L : Type) [Lattice L] [Finite L] [Nonempty L], IsSubgroupLatticeInterval L := by
@@ -166,7 +170,8 @@ theorem finite_lattice_representation_problem :
 
 /-- **Upper-interval variant** ([PP80]; see `isSubgroupLatticeInterval_iff_exists_Icc_top`). Is
 every finite nonempty lattice $L$ order-isomorphic to the overgroup interval `Set.Icc H ⊤` for
-some finite group $G$ and subgroup $H \le G$? (Stated in [PP80] rather than on Wikipedia.) -/
+some finite group $G$ and subgroup $H \le G$? (Stated in [PP80] rather than on Wikipedia.)
+Theorem 1.2 of [OAI26] reports a negative answer directly in this form. -/
 @[category research open, question, AMS 6 20]
 theorem finite_lattice_representation_problem.variants.upper_interval :
     ∀ (L : Type) [Lattice L] [Finite L] [Nonempty L],
