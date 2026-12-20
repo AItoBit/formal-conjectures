@@ -47,6 +47,14 @@ theorem negative_of_containment
   rw [map_zero]
   exact closure_minimal hs (isClosed_eq p.continuous_eval continuous_const) (hd' x)
 
+theorem complex_negative_of_containment
+    (h : ∀ s : Set Plane, PairwiseRationalDistances s →
+      ∃ p : MvPolynomial (Fin 2) ℝ, p ≠ 0 ∧
+        ∀ x ∈ s, MvPolynomial.eval (fun i => x i) p = 0) :
+    ¬ ∃ u : Set ℂ, Dense u ∧ u.Pairwise fun a b => dist a b ∈ Set.range Rat.cast :=
+  fun hu => negative_of_containment h (formulations.mp hu)
+
+#print axioms complex_negative_of_containment
 #print axioms formulations
 #print axioms negative_of_containment
 end DistanceAudit
