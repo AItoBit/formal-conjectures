@@ -24,6 +24,8 @@ public import FormalConjecturesUtil
 - [Wikipedia](https://en.wikipedia.org/wiki/Irrational_number#Open_questions)
 - [OAI26a] OpenAI, *Catalan's constant is irrational*. OpenAI Math Release preprint (2026).
   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf
+- [OAI26b] OpenAI, *Algebraic independence of exponentials and π* (December 2026).
+  https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Transcendence/Exponential/EulerPi.lean#L18-L28
 -/
 
 @[expose] public section
@@ -37,16 +39,23 @@ local notation "e" => exp 1
 
 namespace Irrational
 
-/-- Are $e$ and $\pi$ algebraically independent? -/
-@[category research open, question, AMS 33]
+/--
+Are $e$ and $\pi$ algebraically independent?
+
+Yes, by [OAI26b], theorem `OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi`.
+-/
+@[category research solved, question, AMS 33]
 theorem algebraicIndependent_e_pi :
     AlgebraicIndependent ℚ ![e, π] := by
   sorry
 
 /--
 Is $e + \pi$ irrational?
+
+Yes, by algebraic independence of $e$ and $\pi$ over $\mathbb{Q}$ [OAI26b]. A rational sum $q$
+would give the nonzero polynomial relation $X + Y - q = 0$.
 -/
-@[category research open, question, AMS 33]
+@[category research solved, question, AMS 33]
 theorem irrational_e_plus_pi :
     Irrational (e + π) := by
   sorry
