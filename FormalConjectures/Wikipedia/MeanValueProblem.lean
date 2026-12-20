@@ -30,7 +30,8 @@ Given a complex polynomial $p$ of degree $d ≥ 2$ and a complex number $z$
 there is a critical point $c$ of $p$, such that $|p(z)-p(c)|/|z-c| ≤ K* |p'(z)|$ for $K=1$.
 
 
-The conjecture has been proven for:
+The constant-one bound is false (see `mean_value_problem` below).
+The following bounds hold:
 * `K = 4`
   [The fundamental theorem of algebra and complexity theory](https://www.ams.org/journals/bull/1981-04-01/S0273-0979-1981-14858-8/)
   by *Steve Smale*
@@ -47,8 +48,14 @@ namespace MeanValueProblem
 /--
 Given a complex polynomial $p$ of degree $d ≥ 2$ and a complex number $z$
 there is a critical point $c$ of $p$, such that $|p(z)-p(c)|/|z-c| ≤ |p'(z)|$.
+
+This was disproved by OpenAI's GPT-6 Astra in an Epoch AI evaluation. See
+[Adamczewski and Colbrook, *From boundary geometry to counterexamples in Smale's
+mean value problem*](https://arxiv.org/abs/2610.36158) for an exposition of the
+construction. The counterexamples have nonzero derivative at the evaluation point
+and violate the inequality at every critical point.
 -/
-@[category research open, AMS 12]
+@[category research solved, AMS 12]
 lemma mean_value_problem (p : Polynomial ℂ) (hp : 2 ≤ p.degree) (z : ℂ) :
     ∃ c : ℂ, p.derivative.eval c = 0 ∧
       ‖p.eval z - p.eval c‖ / ‖z - c‖ ≤ ‖p.derivative.eval z‖ := by
