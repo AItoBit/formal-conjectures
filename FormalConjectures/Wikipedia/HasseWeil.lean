@@ -99,7 +99,8 @@ theorem HasMeromorphicContinuation.order_eq {L M : ℂ → ℂ} (hL : HasMeromor
 on the initial half-plane and has no poles. Normalization repairs removable singularities
 outside the half-plane without changing the prescribed values inside. -/
 @[category API, AMS 11 14]
-theorem HasMeromorphicContinuation.exists_analytic_iff {L : ℂ → ℂ} (hL : HasMeromorphicContinuation E L) :
+theorem HasMeromorphicContinuation.exists_analytic_iff {L : ℂ → ℂ}
+    (hL : HasMeromorphicContinuation E L) :
     (∃ F, HasAnalyticContinuation E F) ↔
       (∀ z : ℂ, 3 / 2 < z.re → AnalyticAt ℂ L z) ∧
       (∀ z : ℂ, 0 ≤ meromorphicOrderAt L z) := by
