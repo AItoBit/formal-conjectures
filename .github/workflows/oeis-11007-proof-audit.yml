@@ -25,7 +25,9 @@ jobs:
         run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = '5df5c231956962c04274afbf60d9a2d4c90aef99'
-          lake --wfail build FormalConjectures/OEIS/100434.lean FormalConjectures/OEIS/100475.lean FormalConjectures/OEIS/100478.lean FormalConjectures/OEIS/100800.lean FormalConjectures/OEIS/101779.lean FormalConjectures/OEIS/102847.lean FormalConjectures/OEIS/103151.lean FormalConjectures/OEIS/103311.lean FormalConjectures/OEIS/103425.lean
+          for source in FormalConjectures/OEIS/100434.lean FormalConjectures/OEIS/100475.lean FormalConjectures/OEIS/100478.lean FormalConjectures/OEIS/100800.lean FormalConjectures/OEIS/101779.lean FormalConjectures/OEIS/102847.lean FormalConjectures/OEIS/103151.lean FormalConjectures/OEIS/103311.lean FormalConjectures/OEIS/103425.lean; do
+            lake --wfail build "$source"
+          done
           cat > Review11007Axioms.lean <<'LEAN'
           import FormalConjectures.OEIS.«100434»
           import FormalConjectures.OEIS.«100475»
@@ -37,7 +39,9 @@ jobs:
           import FormalConjectures.OEIS.«103311»
           import FormalConjectures.OEIS.«103425»
           
-          set_option pp.width 240
+          /-! Exact axiom audit for the proofs submitted in PR #11007. -/
+          
+          set_option format.width 240
           
           #print axioms OeisA100434.pair_relations
           #print axioms OeisA100434.a_even
