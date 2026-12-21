@@ -167,13 +167,39 @@ The following rows have an argument or counterexample. These results include rep
 | [692](catalog/WrittenOnTheWallII/692.md) | written-positive | [Written proof of the indicated graph inequality. See also the independent audit.](Research/work-wall/Proofs.md) |
 | [693](catalog/WrittenOnTheWallII/693.md) | written-positive | [Adaptation of Ryan Bethencourt’s peripheral packing argument.](Research/work-wall/WOW434d.md) |
 | [694](catalog/WrittenOnTheWallII/694.md) | written-positive | [The complementary degeneracy bound follows by a clique argument and a spanning-tree radius estimate.](Research/work-wall/WOW434e.md) |
+| [700](catalog/Arxiv/700.md) | external-negative | [azakhtyamov’s counterexample plus a separate interval certificate and written extension to all n ≥ 46.](batches/124/700.md) |
 | [707](catalog/Arxiv/707.md) | finite-negative | [Two independent exhaustive implementations refute the claim using nine-mark rulers.](Research/work-golomb/README.md) |
+| [712](catalog/Arxiv/712.md) | external-negative | [Atashbar refutes the universal assertion with constant imbalance one.](batches/126/712.md) |
+| [713](catalog/Arxiv/713.md) | external-negative | [Atashbar’s one-extra-worker refutation and separate exact moment tests.](batches/126/713.md) |
+| [719](catalog/Arxiv/719.md) | external-positive | [Jack Ryan’s external proof and comparison of the exact statement, without local rebuild.](batches/127/719.md) |
+| [731](catalog/Arxiv/731.md) | written-positive | [Proposed unboundedness proof by counting equal products of shifted primes.](batches/130/731.md) |
+| [735](catalog/Arxiv/735.md) | external-negative | [Du and Zhan’s 62-vertex counterexample reproduced by exact path enumeration.](batches/130/735.md) |
 | [754](catalog/Arxiv/754.md) | external-positive | [Mira Leung’s external development gives eventual growth. We traced the final inequality without rebuilding the external proof.](Research/Theta/README.md) |
 | [757](catalog/Arxiv/757.md) | finite-negative | [Two finite algorithms verify the known 48-vertex counterexample.](Research/work-finite/README.md) |
 | [765](catalog/Arxiv/765.md) | specialized-negative | [Lean checks two distinct minimizing boxes at a single volume in dimension three. The translation to the general statement is written.](Research/work-finite/README.md) |
 | [775](catalog/Arxiv/775.md) | lean-positive | [Standalone Lean proof using a common suffix and a finite residual automaton. No upstream Mathlib build.](Research/VisiblyPushdown/README.md) |
 
 ## Further work
+
+[Batch 130](batches/130/README.md) · A proposed written proof of unboundedly many loops, an external counterexample by Du and Zhan, and three partial results.
+
+[Batch 129](batches/129/README.md) · Five partial results including a Gibbs limit calculation and exact symmetry tests.
+
+[Batch 128](batches/128/README.md) · Five partial results, including a suffix count for long trajectories and a separation estimate for Welch permutations.
+
+[Batch 127](batches/127/README.md) · Rational witnesses for all 15 single deletions, three other partial results and an external affirmative answer at 719.
+
+[Batch 126](batches/126/README.md) · Two external refutations by Tohid Atashbar from one example, plus three partial results.
+
+[Batch 125](batches/125/README.md) · Five partial results, including a density estimate for subprime descent and exclusions for three periodic Golay seeds.
+
+[Batch 124](batches/124/README.md) · External negative answer at 700 with a separate interval argument for all sizes from 46. Four partial results.
+
+[Batch 123](batches/123/README.md) · A sieve on dyadic progressions, an eight-product tensor, a radius cutoff and a symbolic seed check.
+
+[Batch 122](batches/122/README.md) · Power transport, a failed overlap criterion and a joint Wilson–Wolstenholme lift.
+
+[Batch 121](batches/121/README.md) · Five partial results including a support criterion and joint limit laws for counts at adjacent bases.
 
 [Batch 120](batches/120/README.md) · Five partial results including simultaneous local prescriptions in varying quadratic fields and an orbit construction at order 172.
 
