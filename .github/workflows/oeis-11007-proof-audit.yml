@@ -1,0 +1,79 @@
+name: OEIS PR 11007 proof audit
+on:
+  push:
+    branches: ['checks/oeis-11007-proof-audit']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 5df5c231956962c04274afbf60d9a2d4c90aef99
+          persist-credentials: false
+      - name: Install Lean toolchain manager
+        run: |
+          set -o pipefail
+          curl -sSfL https://github.com/leanprover/elan/releases/download/v1.4.2/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Retrieve compiled Mathlib dependencies
+        run: lake exe cache get
+      - name: Build exact revision and verify axiom closure
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '5df5c231956962c04274afbf60d9a2d4c90aef99'
+          lake --wfail build FormalConjectures/OEIS/100434.lean FormalConjectures/OEIS/100475.lean FormalConjectures/OEIS/100478.lean FormalConjectures/OEIS/100800.lean FormalConjectures/OEIS/101779.lean FormalConjectures/OEIS/102847.lean FormalConjectures/OEIS/103151.lean FormalConjectures/OEIS/103311.lean FormalConjectures/OEIS/103425.lean
+          cat > Review11007Axioms.lean <<'LEAN'
+          import FormalConjectures.OEIS.«100434»
+          import FormalConjectures.OEIS.«100475»
+          import FormalConjectures.OEIS.«100478»
+          import FormalConjectures.OEIS.«100800»
+          import FormalConjectures.OEIS.«101779»
+          import FormalConjectures.OEIS.«102847»
+          import FormalConjectures.OEIS.«103151»
+          import FormalConjectures.OEIS.«103311»
+          import FormalConjectures.OEIS.«103425»
+          
+          set_option pp.width 240
+          
+          #print axioms OeisA100434.pair_relations
+          #print axioms OeisA100434.a_even
+          #print axioms OeisA100434.a_odd
+          #print axioms OeisA100434.conjecture1
+          #print axioms OeisA100434.conjecture2
+          #print axioms OeisA100434.conjecture3
+          #print axioms OeisA100475.a_5
+          #print axioms OeisA100478.a_5
+          #print axioms OeisA100478.a_6
+          #print axioms OeisA100478.a_7
+          #print axioms OeisA100478.a_8
+          #print axioms OeisA100478.a_9
+          #print axioms OeisA100800.a_10
+          #print axioms OeisA101779.a_5
+          #print axioms OeisA101779.admissible
+          #print axioms OeisA101779.conjecture_of_prime_tuples
+          #print axioms OeisA102847.a_7
+          #print axioms OeisA102847.a_8
+          #print axioms OeisA102847.factorizations
+          #print axioms OeisA103151.a_pos_iff
+          #print axioms OeisA103151.atMostThreePrimes_of_a_pos
+          #print axioms OeisA103311.a_abs_eq_fib
+          #print axioms OeisA103425.conjecture
+          LEAN
+          lake env lean -DwarningAsError=true Review11007Axioms.lean | tee axioms.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          src = Path('Review11007Axioms.lean').read_text()
+          expected = set(re.findall(r'^#print axioms (\S+)$', src, re.M))
+          pattern = r"^'([^']+)' (?:depends on axioms: \[(.*?)\]|does not depend on any axioms)$"
+          reports = re.findall(pattern, Path('axioms.txt').read_text(), re.M)
+          assert len(reports) == len(expected) and {n for n, _ in reports} == expected, reports
+          for name, axioms in reports:
+              actual = {a.strip() for a in axioms.split(',') if a.strip()}
+              assert actual <= {'propext', 'Classical.choice', 'Quot.sound'}, (name, actual)
+          print(f'Verified {len(reports)} exact axiom lists.')
+          PY
