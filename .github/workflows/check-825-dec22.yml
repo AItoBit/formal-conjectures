@@ -20,6 +20,7 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           export PATH="$HOME/.elan/bin:$PATH"
           lean --version
+          lake --version
           lake exe cache get
       - name: Build the changed modules
         run: |
